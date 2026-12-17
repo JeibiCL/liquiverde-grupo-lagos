@@ -33,6 +33,8 @@ def _basket_out(basket: Basket) -> BasketOut:
         ],
         total_cost=basket.total_cost,
         sustainability_avg=basket.sustainability_avg,
+        savings=SavingsOut(**basket.savings.__dict__),
+        impact=ImpactOut(**basket.impact.__dict__),
     )
 
 
@@ -74,6 +76,4 @@ def optimize(
             )
             for p in outcome.frontier
         ],
-        savings=SavingsOut(**outcome.savings.__dict__),
-        impact=ImpactOut(**outcome.impact.__dict__),
     )

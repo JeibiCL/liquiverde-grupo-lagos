@@ -9,7 +9,8 @@ from dataclasses import asdict
 
 from sqlmodel import Session, select
 
-from app.algorithms.scoring import ScoreResult, Weights, score_product
+from app.algorithms.scoring import ScoreResult, Weights, score_product, sustainability
+from app.algorithms.substitution import SubCandidate, Substitute, rank_substitutes
 from app.categories import get_category
 from app.models import Product
 from app.schemas import ProductOut, ScoreOut
@@ -58,4 +59,43 @@ def to_product_out(product: Product, score: ScoreResult) -> ProductOut:
     """Serializa un Product + su ScoreResult a ProductOut."""
     out = ProductOut.model_validate(product)
     out.score = ScoreOut(**asdict(score))
+    return out
+
+
+def substitutes_for(
+    session: Session,
+    product: Product,
+    stats: dict[str, tuple[float, float]],
+    weights: Weights,
+    limit: int = 5,
+) -> list[tuple[Product, ScoreResult, Substitute]]:
+    """Sustitutos rankeados de la misma categoría. Devuelve (producto, score, sub)."""
+    siblings = list(
+        session.exec(select(Product).where(Product.category == product.category)).all()
+    )
+    by_id: dict[int, tuple[Product, ScoreResult]] = {}
+    candidates: list[SubCandidate] = []
+    target: SubCandidate | None = None
+    for p in siblings:
+        sr = score_for(p, stats, weights)
+        by_id[p.id] = (p, sr)
+        sc = SubCandidate(
+            ref=p.id,
+            total=sr.total,
+            sustainability=sustainability(sr.environmental, sr.social, weights),
+            price=p.price_clp,
+            nutriscore_grade=p.nutriscore_grade,
+        )
+        candidates.append(sc)
+        if p.id == product.id:
+            target = sc
+
+    if target is None:
+        return []
+
+    ranked = rank_substitutes(target, candidates, limit)
+    out: list[tuple[Product, ScoreResult, Substitute]] = []
+    for sub in ranked:
+        p, sr = by_id[sub.ref]
+        out.append((p, sr, sub))
     return out

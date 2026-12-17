@@ -6,8 +6,13 @@ from app.algorithms.scoring import Weights, make_weights
 from app.categories import get_category
 from app.db import get_session
 from app.models import Product
-from app.schemas import ProductOut
-from app.services.catalog import score_for, to_product_out, unit_price_stats
+from app.schemas import ProductOut, SubstituteOut
+from app.services.catalog import (
+    score_for,
+    substitutes_for,
+    to_product_out,
+    unit_price_stats,
+)
 
 router = APIRouter()
 
@@ -69,3 +74,25 @@ def get_product(
         raise HTTPException(status_code=404, detail="Producto no encontrado")
     stats = unit_price_stats(session)
     return _to_out(product, stats, weights)
+
+
+@router.get("/products/{product_id}/substitutes", response_model=list[SubstituteOut])
+def get_substitutes(
+    product_id: int,
+    limit: int = Query(default=5, ge=1, le=20),
+    weights: Weights = Depends(get_weights),
+    session: Session = Depends(get_session),
+) -> list[SubstituteOut]:
+    product = session.get(Product, product_id)
+    if product is None:
+        raise HTTPException(status_code=404, detail="Producto no encontrado")
+    stats = unit_price_stats(session)
+    return [
+        SubstituteOut(
+            product=to_product_out(p, sr),
+            delta_total=round(sub.delta_total, 1),
+            delta_price=sub.delta_price,
+            label=sub.label,
+        )
+        for p, sr, sub in substitutes_for(session, product, stats, weights, limit)
+    ]

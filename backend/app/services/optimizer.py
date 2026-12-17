@@ -55,6 +55,8 @@ class Basket:
     items: list[BasketLine]
     total_cost: int
     sustainability_avg: float
+    savings: SavingsResult
+    impact: ImpactResult
 
 
 @dataclass
@@ -69,8 +71,6 @@ class OptimizeOutcome:
     recommended: Basket
     cheapest: Basket
     frontier: list[FrontierPointData]
-    savings: SavingsResult
-    impact: ImpactResult
 
 
 def optimize_list(
@@ -131,6 +131,26 @@ def optimize_list(
 
     total_qty = sum(quantities)
 
+    # Baseline COMPARTIDO por ambas canastas:
+    #  - costo: Σ mediana(precio de la categoría) × cantidad
+    #  - CO2:   Σ co2 con A = mediana de A en la categoría
+    baseline_total = sum(
+        category_median([p.price_clp for p in products_by_group[gi]]) * quantities[gi]
+        for gi in range(len(cats))
+    )
+    baseline_co2 = 0.0
+    for gi, cat in enumerate(cats):
+        a_values = [sr.environmental for sr in scores_by_group[gi] if sr.environmental is not None]
+        a_median = category_median(a_values) if a_values else 0.0
+        baseline_co2 += product_co2(cat.co2_per_kg, cat.net_kg, quantities[gi], a_median)
+
+    def optimized_co2_of(point: FrontierPoint) -> float:
+        total = 0.0
+        for gi, cat in enumerate(cats):
+            a_chosen = scores_by_group[gi][point.choices[gi]].environmental or 0.0
+            total += product_co2(cat.co2_per_kg, cat.net_kg, quantities[gi], a_chosen)
+        return total
+
     def build_basket(point: FrontierPoint) -> Basket:
         lines: list[BasketLine] = []
         for gi, choice in enumerate(point.choices):
@@ -150,31 +170,14 @@ def optimize_list(
             items=lines,
             total_cost=point.cost,
             sustainability_avg=round(point.value / total_qty, 1) if total_qty else 0.0,
+            savings=compute_savings(baseline_total, point.cost),
+            impact=compute_impact(baseline_co2, optimized_co2_of(point)),
         )
 
     recommended = build_basket(rec_point)
     cheapest = build_basket(cheap_point)
 
-    # 4) Ahorro: baseline = mediana de precio por categoría × cantidad.
-    baseline_total = sum(
-        category_median([p.price_clp for p in products_by_group[gi]]) * quantities[gi]
-        for gi in range(len(cats))
-    )
-    savings = compute_savings(baseline_total, rec_point.cost)
-
-    # 5) Impacto CO2: baseline con A mediana de la categoría, optimizado con A elegido.
-    baseline_co2 = 0.0
-    optimized_co2 = 0.0
-    for gi, cat in enumerate(cats):
-        qty = quantities[gi]
-        a_values = [sr.environmental for sr in scores_by_group[gi] if sr.environmental is not None]
-        a_median = category_median(a_values) if a_values else 0.0
-        baseline_co2 += product_co2(cat.co2_per_kg, cat.net_kg, qty, a_median)
-        a_chosen = scores_by_group[gi][rec_point.choices[gi]].environmental or 0.0
-        optimized_co2 += product_co2(cat.co2_per_kg, cat.net_kg, qty, a_chosen)
-    impact = compute_impact(baseline_co2, optimized_co2)
-
-    # 6) Frente submuestreado para el gráfico.
+    # Frente submuestreado para el gráfico.
     frontier = [
         FrontierPointData(
             cost=pt.cost,
@@ -184,10 +187,4 @@ def optimize_list(
         for pt in subsample_frontier(result.frontier)
     ]
 
-    return OptimizeOutcome(
-        recommended=recommended,
-        cheapest=cheapest,
-        frontier=frontier,
-        savings=savings,
-        impact=impact,
-    )
+    return OptimizeOutcome(recommended=recommended, cheapest=cheapest, frontier=frontier)

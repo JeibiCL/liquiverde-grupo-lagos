@@ -42,6 +42,13 @@ class ProductOut(BaseModel):
     model_config = ConfigDict(from_attributes=True)
 
 
+class SubstituteOut(BaseModel):
+    product: ProductOut
+    delta_total: float  # mejora de score total vs. el producto base
+    delta_price: int  # diferencia de precio (negativo = más barato)
+    label: str  # texto explicativo del porqué
+
+
 class CategoryOut(BaseModel):
     slug: str
     name: str
@@ -80,18 +87,6 @@ class BasketItemOut(BaseModel):
     sustainability: float
 
 
-class BasketOut(BaseModel):
-    items: list[BasketItemOut]
-    total_cost: int
-    sustainability_avg: float
-
-
-class FrontierPointOut(BaseModel):
-    cost: int
-    sustainability_avg: float
-    within_budget: bool
-
-
 class SavingsOut(BaseModel):
     baseline_cost: int
     optimized_cost: int
@@ -106,9 +101,24 @@ class ImpactOut(BaseModel):
     pct: float
 
 
+class BasketOut(BaseModel):
+    items: list[BasketItemOut]
+    total_cost: int
+    sustainability_avg: float
+    # Ahorro e impacto propios de ESTA canasta (mismo baseline para ambas), para
+    # mostrar en el front el trade-off entre ahorrar (cheapest) y ser más
+    # sustentable (recommended).
+    savings: SavingsOut
+    impact: ImpactOut
+
+
+class FrontierPointOut(BaseModel):
+    cost: int
+    sustainability_avg: float
+    within_budget: bool
+
+
 class OptimizeResponse(BaseModel):
     recommended: BasketOut
     cheapest: BasketOut
     frontier: list[FrontierPointOut]
-    savings: SavingsOut
-    impact: ImpactOut

@@ -83,8 +83,32 @@ def test_optimize_happy_path():
     assert len(data["recommended"]["items"]) == 2
     assert data["cheapest"]["total_cost"] <= data["recommended"]["total_cost"]
     assert len(data["frontier"]) >= 1
-    assert all(k in data["savings"] for k in ("baseline_cost", "optimized_cost", "amount", "pct"))
-    assert all(k in data["impact"] for k in ("baseline_co2_kg", "optimized_co2_kg", "reduction_kg", "pct"))
+
+    # Ahorro e impacto ahora van DENTRO de cada canasta.
+    for basket_key in ("recommended", "cheapest"):
+        b = data[basket_key]
+        assert all(k in b["savings"] for k in ("baseline_cost", "optimized_cost", "amount", "pct"))
+        assert all(k in b["impact"] for k in ("baseline_co2_kg", "optimized_co2_kg", "reduction_kg", "pct"))
+
+    # El mismo baseline para ambas; cheapest ahorra al menos tanto como recommended.
+    assert data["cheapest"]["savings"]["baseline_cost"] == data["recommended"]["savings"]["baseline_cost"]
+    assert data["cheapest"]["savings"]["amount"] >= data["recommended"]["savings"]["amount"]
+
+
+def test_substitutes_same_category_only():
+    leches = client.get("/api/products", params={"category": "leche-1l"}).json()
+    target = next(p for p in leches if p["name"] == "Leche barata")
+    r = client.get(f"/api/products/{target['id']}/substitutes")
+    assert r.status_code == 200
+    subs = r.json()
+    for s in subs:
+        assert s["product"]["category"] == "leche-1l"
+        assert s["product"]["id"] != target["id"]
+        assert "label" in s
+
+
+def test_substitutes_404_for_missing_product():
+    assert client.get("/api/products/999999/substitutes").status_code == 404
 
 
 def test_optimize_unknown_category_is_422():
