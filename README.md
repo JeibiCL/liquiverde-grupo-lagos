@@ -16,6 +16,36 @@ Prueba técnica — Grupo Lagos (Software Engineer I).
 
 ---
 
+## Funcionalidades
+
+### Pestaña **Productos**
+
+- Buscar por nombre o marca y filtrar por categoría.
+- Ver score total, confianza y desglose (económico / ambiental / social).
+- Badge **Dato de ejemplo** en productos manuales.
+- Consultar **código de barras**: primero en el catálogo local; si no está, se
+  consulta Open Food Facts en vivo (sin precio → score económico N/A). Si OFF
+  no responde, se muestra un error claro (502).
+- Al hacer clic en un producto: desglose del score y sustitutos sugeridos.
+
+### Pestaña **Mi lista**
+
+- Armar una lista eligiendo categorías y cantidades, más un presupuesto.
+- Optimizar: canasta **más barata** y **recomendada** (máx. sostenibilidad
+  dentro del presupuesto), cada una con ahorro e impacto de CO₂.
+- Gráfico del frente de Pareto (costo vs. sostenibilidad).
+
+### Capturas
+
+<!-- Agrega aquí las capturas en docs/, por ejemplo:
+
+![Búsqueda de productos](docs/productos.png)
+![Optimización de lista](docs/lista.png)
+
+-->
+
+---
+
 ## Cómo correr local
 
 Se necesitan **dos terminales**: backend (puerto 8000) y frontend (puerto 5173).
@@ -47,15 +77,15 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8000
 ```
 
-Comprobá que responde:
+Comprueba que responde:
 
 - Health: [http://127.0.0.1:8000/api/health](http://127.0.0.1:8000/api/health)
 - Docs interactivas: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
 En el **primer arranque**, si la base está vacía, se carga
-`backend/data/products_seed.json` (~120 productos). Si regenerás el seed y
-querés forzar la recarga, borrá el archivo SQLite (`backend/liquiverde.db`) y
-reiniciá uvicorn.
+`backend/data/products_seed.json` (128 productos). Si regeneras el seed y
+quieres forzar la recarga, borra el archivo SQLite (`backend/liquiverde.db`) y
+reinicia uvicorn.
 
 ### 2. Frontend
 
@@ -67,12 +97,23 @@ npm install
 npm run dev
 ```
 
-Abrí [http://localhost:5173](http://localhost:5173).
+Abre [http://localhost:5173](http://localhost:5173).
 
 Vite proxya `/api` → `http://127.0.0.1:8000`, así que no hace falta configurar
 CORS a mano en desarrollo (igual el backend lo tiene habilitado para ese origen).
 
 ### 3. Tests del backend
+
+Hay **63 tests** que cubren:
+
+- **scoring**: min-max económico, cascada ambiental, social con/sin
+  Nutri-Score, re-normalización de pesos, pesos inválidos
+- **knapsack**: frente vs. fuerza bruta, no-dominancia, presupuesto
+  insuficiente, redondeo ceil del costo
+- **savings**: mediana par/impar, ahorro negativo, factor CO₂
+- **substitution**: misma categoría, filtro Nutri-Score, etiquetas
+- **api**: health, productos con score, optimize happy path y 422s,
+  sustitutos, barcode (local / OFF / 404 / 502)
 
 ```bash
 cd backend
@@ -84,15 +125,15 @@ cd backend
 
 ## Variables de entorno
 
-Copiá `.env.example` a `backend/.env` (o a la raíz desde donde corrés uvicorn) si
-querés sobreescribir los defaults. **No se necesitan API keys**: Open Food Facts
+Copia `.env.example` a `backend/.env` (o a la raíz desde donde corres uvicorn) si
+quieres sobreescribir los defaults. **No se necesitan API keys**: Open Food Facts
 es abierta.
 
 | Variable | Default | Para qué sirve |
 |---|---|---|
 | `DATABASE_URL` | `sqlite:///./liquiverde.db` | Ruta de la base SQLite |
-| `OFF_BASE_URL` | `https://world.openfoodfacts.org` | Base de la API de OFF (solo el script del dataset y, si se agrega, el lookup por barcode) |
-| `OFF_USER_AGENT` | `LiquiVerde/0.1 (tu-email@ejemplo.com)` | OFF pide un User-Agent identificable; reemplazá el email |
+| `OFF_BASE_URL` | `https://world.openfoodfacts.org` | Base de la API de OFF (dataset offline + lookup por código de barras) |
+| `OFF_USER_AGENT` | `LiquiVerde/0.1 (tu-email@ejemplo.com)` | OFF pide un User-Agent identificable; reemplaza el email |
 | `OFF_TIMEOUT_S` | `5` | Timeout de requests a OFF (segundos) |
 | `CORS_ORIGINS` | `http://localhost:5173` | Orígenes permitidos (separados por coma) |
 | `KNAPSACK_STEP_CLP` | `10` | Discretización del presupuesto en la mochila (CLP) |
@@ -106,8 +147,8 @@ es abierta.
 
 El catálogo se arma **offline** con `backend/scripts/build_dataset.py`, que
 consulta OFF por categoría y guarda el resultado en
-`backend/data/products_seed.json` (se versiona en el repo). La app **no depende
-de OFF en runtime**.
+`backend/data/products_seed.json` (se versiona en el repo). En runtime la app
+usa ese seed; el lookup por código de barras es la única llamada opcional a OFF.
 
 El script es incremental: respeta rate limits (pausa ~8 s entre categorías),
 reintenta ante 503/429 con backoff, y guarda tras cada categoría.
@@ -140,6 +181,9 @@ categoría (rango realista, múltiplos de $10, premium ×1.15 si hay orgánico /
 comercio justo). Reproducibles, pero **no son precios de góndola**. La API los
 marca con `price_is_synthetic: true`.
 
+Los productos encontrados solo por barcode en OFF **no tienen precio**: el score
+económico queda N/A y el total se re-normaliza sobre ambiental y social.
+
 ### ⚠️ Los productos `manual` usan marcas reales con datos ilustrativos
 
 Los nombres de marca son solo para verosimilitud. Sus etiquetas, Eco-Score y
@@ -158,7 +202,7 @@ cd backend
 .\.venv\Scripts\python.exe -m scripts.build_dataset --force    # re-baja todo
 ```
 
-Después de regenerar, borrá `liquiverde.db` y reiniciá el backend para reseedear.
+Después de regenerar, borra `liquiverde.db` y reinicia el backend para reseedear.
 
 ### Decisión de modelado: categorías por presentación
 
@@ -330,10 +374,11 @@ Base: `/api`. Docs: `/docs`.
 | `GET` | `/categories` | Categorías con conteo de productos |
 | `GET` | `/products?q=&category=&limit=` | Búsqueda local (nombre/marca); score incluido. Coincidencias por nombre antes que por marca |
 | `GET` | `/products/{id}` | Detalle + score |
+| `GET` | `/products/barcode/{code}` | Local primero; si no, OFF en vivo (sin precio). 404 si no existe; 502 si OFF falla |
 | `GET` | `/products/{id}/substitutes?limit=` | Sustitutos rankeados |
 | `POST` | `/lists/optimize` | Mochila de Pareto + ahorro + impacto |
 
-Pesos opcionales en productos/sustitutos: query `w_eco`, `w_env`, `w_soc`.
+Pesos opcionales en productos/sustitutos/barcode: query `w_eco`, `w_env`, `w_soc`.
 
 ### Ejemplo `POST /lists/optimize`
 
@@ -355,6 +400,8 @@ Respuesta: `recommended` y `cheapest` (cada una con `items`, `savings`,
 
 Errores frecuentes → **422**: categoría inexistente, lista vacía, pesos
 inválidos, presupuesto insuficiente (incluye `min_cost_required` en el body).
+Barcode: **404** si no está en local ni en OFF; **502** si OFF está caído o
+timeout.
 
 ---
 
@@ -369,12 +416,11 @@ inválidos, presupuesto insuficiente (incluye `min_cost_required` en el body).
   respecto de “sin dato”; la confianza mitiga la lectura.
 - **CO₂ aproximado**: `factor_A` y `co2_per_kg` por categoría, no por producto.
 - **Categorías fijas**: no hay búsqueda libre de nuevas categorías en runtime.
-- **Barcode vía OFF en vivo**: fuera de alcance de esta entrega (la búsqueda
-  local cubre el flujo de productos).
+- **Barcode sin precio**: un producto solo encontrado en OFF no tiene precio
+  local; el score económico queda N/A.
 
 ## Mejoras futuras
 
-- Lookup por código de barras con OFF (con 502 claro si OFF cae)
 - Sliders de pesos en el frontend
 - Ítems opcionales en la mochila (“saltar” un grupo)
 - Docker Compose

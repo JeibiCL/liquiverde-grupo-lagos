@@ -15,12 +15,13 @@ class ScoreOut(BaseModel):
 
 
 class ProductOut(BaseModel):
-    id: int
+    # id/price_clp pueden ser None en lookup por barcode solo en OFF (sin precio).
+    id: int | None = None
     barcode: str | None
     name: str
     brand: str | None
     category: str
-    price_clp: int
+    price_clp: int | None = None
     net_amount: float
     net_unit: str
     ecoscore_score: float | None

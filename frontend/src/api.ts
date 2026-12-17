@@ -10,12 +10,12 @@ export interface Score {
 }
 
 export interface Product {
-  id: number;
+  id: number | null;
   barcode: string | null;
   name: string;
   brand: string | null;
   category: string;
-  price_clp: number;
+  price_clp: number | null;
   net_amount: number;
   net_unit: string;
   ecoscore_score: number | null;
@@ -121,7 +121,7 @@ async function requestJSON<T>(url: string, init?: RequestInit): Promise<T> {
     } catch {
       detail = res.statusText;
     }
-    throw new Error(parseDetail(detail, res.status));
+    throw new ApiError(res.status, parseDetail(detail, res.status));
   }
   return res.json() as Promise<T>;
 }
@@ -138,6 +138,18 @@ export function searchProducts(q: string, category: string | null): Promise<Prod
 export const getSubstitutes = (id: number) =>
   requestJSON<Substitute[]>(`/api/products/${id}/substitutes?limit=5`);
 
+export const getByBarcode = (code: string) =>
+  requestJSON<Product>(`/api/products/barcode/${encodeURIComponent(code.trim())}`);
+
+/** Error de fetch con status HTTP (para distinguir 502 de OFF). */
+export class ApiError extends Error {
+  status: number;
+  constructor(status: number, message: string) {
+    super(message);
+    this.status = status;
+  }
+}
+
 export const optimizeList = (body: OptimizeRequest) =>
   requestJSON<OptimizeResponse>("/api/lists/optimize", {
     method: "POST",
@@ -145,9 +157,11 @@ export const optimizeList = (body: OptimizeRequest) =>
     body: JSON.stringify(body),
   });
 
-export const formatCLP = (n: number) =>
-  new Intl.NumberFormat("es-CL", {
+export const formatCLP = (n: number | null | undefined) => {
+  if (n == null) return "Sin precio";
+  return new Intl.NumberFormat("es-CL", {
     style: "currency",
     currency: "CLP",
     maximumFractionDigits: 0,
   }).format(n);
+};

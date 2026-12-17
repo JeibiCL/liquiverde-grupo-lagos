@@ -16,7 +16,8 @@ engine = create_engine(
 
 SEED = [
     # leche-1l (co2 1.4, net 1.0 l)
-    dict(category="leche-1l", name="Leche barata", price_clp=1000, net_amount=1.0, net_unit="l",
+    dict(category="leche-1l", name="Leche barata", barcode="7801234567890",
+         price_clp=1000, net_amount=1.0, net_unit="l",
          ecoscore_grade="c", nutriscore_grade="b", source="off"),
     dict(category="leche-1l", name="Leche verde", price_clp=1200, net_amount=1.0, net_unit="l",
          ecoscore_grade="a", nutriscore_grade="a", labels=["en:organic"], origins=["en:chile"],
@@ -93,6 +94,69 @@ def test_optimize_happy_path():
     # El mismo baseline para ambas; cheapest ahorra al menos tanto como recommended.
     assert data["cheapest"]["savings"]["baseline_cost"] == data["recommended"]["savings"]["baseline_cost"]
     assert data["cheapest"]["savings"]["amount"] >= data["recommended"]["savings"]["amount"]
+
+
+def test_barcode_local_hit():
+    r = client.get("/api/products/barcode/7801234567890")
+    assert r.status_code == 200
+    data = r.json()
+    assert data["name"] == "Leche barata"
+    assert data["score"] is not None
+    assert data["price_clp"] == 1000
+
+
+def test_barcode_off_live_without_price(monkeypatch):
+    from app.services.off_client import OffProduct
+    import app.api.products as products_api
+
+    def fake_fetch(code: str):
+        return OffProduct(
+            barcode=code,
+            name="Producto OFF Demo",
+            brand="DemoBrand",
+            ecoscore_grade="b",
+            nutriscore_grade="c",
+            labels=["en:organic"],
+            origins=["en:chile"],
+            packaging=[],
+            image_url=None,
+        )
+
+    monkeypatch.setattr(products_api, "fetch_by_barcode", fake_fetch)
+
+    r = client.get("/api/products/barcode/9999999999999")
+    assert r.status_code == 200
+    data = r.json()
+    assert data["id"] is None
+    assert data["price_clp"] is None
+    assert data["name"] == "Producto OFF Demo"
+    assert data["score"]["economic"] is None
+    assert data["score"]["total"] is not None
+
+
+def test_barcode_off_unavailable_is_502(monkeypatch):
+    from app.services.off_client import OffUnavailableError
+    import app.api.products as products_api
+
+    def boom(code: str):
+        raise OffUnavailableError("Open Food Facts no está disponible ahora (HTTP 503).")
+
+    monkeypatch.setattr(products_api, "fetch_by_barcode", boom)
+    r = client.get("/api/products/barcode/9999999999998")
+    assert r.status_code == 502
+    assert "Open Food Facts" in r.json()["detail"]
+
+
+def test_barcode_not_found_is_404(monkeypatch):
+    from app.services.off_client import OffNotFoundError
+    import app.api.products as products_api
+
+    def missing(code: str):
+        raise OffNotFoundError(f"No se encontró el código {code} en Open Food Facts.")
+
+    monkeypatch.setattr(products_api, "fetch_by_barcode", missing)
+    r = client.get("/api/products/barcode/0000000000000")
+    assert r.status_code == 404
 
 
 def test_substitutes_same_category_only():

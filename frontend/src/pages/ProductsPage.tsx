@@ -1,6 +1,7 @@
 import {
   Alert,
   Badge,
+  Button,
   Card,
   Divider,
   Drawer,
@@ -13,13 +14,15 @@ import {
   TextInput,
 } from "@mantine/core";
 import { useDebouncedValue } from "@mantine/hooks";
-import { useEffect, useState } from "react";
+import { FormEvent, useEffect, useState } from "react";
 
 import {
+  ApiError,
   Category,
   Product,
   Substitute,
   formatCLP,
+  getByBarcode,
   getCategories,
   getSubstitutes,
   searchProducts,
@@ -136,6 +139,10 @@ export function ProductsPage() {
   const [substitutes, setSubstitutes] = useState<Substitute[]>([]);
   const [subsLoading, setSubsLoading] = useState(false);
 
+  const [barcode, setBarcode] = useState("");
+  const [barcodeLoading, setBarcodeLoading] = useState(false);
+  const [barcodeError, setBarcodeError] = useState<string | null>(null);
+
   useEffect(() => {
     getCategories().then(setCategories).catch(() => {});
   }, []);
@@ -153,10 +160,39 @@ export function ProductsPage() {
     setSelected(product);
     setSubsLoading(true);
     setSubstitutes([]);
+    if (product.id == null) {
+      setSubsLoading(false);
+      return;
+    }
     getSubstitutes(product.id)
       .then(setSubstitutes)
       .catch(() => setSubstitutes([]))
       .finally(() => setSubsLoading(false));
+  }
+
+  async function onBarcodeSubmit(e: FormEvent) {
+    e.preventDefault();
+    const code = barcode.trim();
+    if (!code) {
+      setBarcodeError("Ingresa un código de barras.");
+      return;
+    }
+    setBarcodeError(null);
+    setBarcodeLoading(true);
+    try {
+      const product = await getByBarcode(code);
+      openProduct(product);
+    } catch (err) {
+      const msg =
+        err instanceof ApiError
+          ? err.message
+          : err instanceof Error
+            ? err.message
+            : "No se pudo consultar el código.";
+      setBarcodeError(msg);
+    } finally {
+      setBarcodeLoading(false);
+    }
   }
 
   const categoryOptions = categories.map((c) => ({
@@ -185,6 +221,27 @@ export function ProductsPage() {
           style={{ flex: "0 0 240px", width: 240 }}
         />
       </Group>
+
+      <form onSubmit={onBarcodeSubmit}>
+        <Group align="flex-end" grow preventGrowOverflow={false}>
+          <TextInput
+            label="Código de barras"
+            placeholder="ej. 7801620001234"
+            value={barcode}
+            onChange={(e) => setBarcode(e.currentTarget.value)}
+            style={{ flex: 1, minWidth: 180 }}
+          />
+          <Button type="submit" loading={barcodeLoading} style={{ flex: "0 0 auto" }}>
+            Consultar
+          </Button>
+        </Group>
+      </form>
+
+      {barcodeError && (
+        <Alert color="orange" title="Código de barras">
+          {barcodeError}
+        </Alert>
+      )}
 
       {error && (
         <Alert color="red">
@@ -233,7 +290,12 @@ export function ProductsPage() {
                 <Text size="xl" fw={700} mt={6}>
                   {formatCLP(selected.price_clp)}
                 </Text>
-                {selected.price_is_synthetic && (
+                {selected.price_clp == null && (
+                  <Text size="xs" c="dimmed">
+                    Consulta en vivo a Open Food Facts: sin precio local (score económico N/A).
+                  </Text>
+                )}
+                {selected.price_clp != null && selected.price_is_synthetic && (
                   <Text size="xs" c="dimmed">
                     Precio de ejemplo (sintético).
                   </Text>
@@ -262,24 +324,26 @@ export function ProductsPage() {
               </Text>
             )}
 
-            <div>
-              <Divider label="Sustitutos sugeridos" labelPosition="left" mb="sm" />
-              {subsLoading ? (
-                <Group justify="center" py="md">
-                  <Loader size="sm" />
-                </Group>
-              ) : substitutes.length === 0 ? (
-                <Text size="sm" c="dimmed">
-                  No hay sustitutos mejores en esta categoría.
-                </Text>
-              ) : (
-                <Stack gap="xs">
-                  {substitutes.map((s) => (
-                    <SubstituteRow key={s.product.id} sub={s} />
-                  ))}
-                </Stack>
-              )}
-            </div>
+            {selected.id != null && (
+              <div>
+                <Divider label="Sustitutos sugeridos" labelPosition="left" mb="sm" />
+                {subsLoading ? (
+                  <Group justify="center" py="md">
+                    <Loader size="sm" />
+                  </Group>
+                ) : substitutes.length === 0 ? (
+                  <Text size="sm" c="dimmed">
+                    No hay sustitutos mejores en esta categoría.
+                  </Text>
+                ) : (
+                  <Stack gap="xs">
+                    {substitutes.map((s) => (
+                      <SubstituteRow key={s.product.id ?? s.product.barcode} sub={s} />
+                    ))}
+                  </Stack>
+                )}
+              </div>
+            )}
           </Stack>
         )}
       </Drawer>
