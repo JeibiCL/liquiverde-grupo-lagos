@@ -1,5 +1,9 @@
 # LiquiVerde
 
+**Demo en vivo:** [https://liquiverde-grupo-lagos.onrender.com/](https://liquiverde-grupo-lagos.onrender.com/)
+
+> En el plan gratis de Render el servicio se duerme tras unos minutos sin uso; la primera carga puede tardar cerca de un minuto.
+
 Asistente de compra sustentable: puntúa productos de supermercado en tres
 dimensiones (económica, ambiental y social) y arma una lista óptima dentro de un
 presupuesto, mostrando el **frente de Pareto** entre costo y sostenibilidad.
@@ -215,13 +219,30 @@ Nutri-Score son **inventados con fines de demostración**:
 
 El frontend muestra el badge **Dato de ejemplo** cuando `source === "manual"`.
 
+### Imágenes de productos
+
+Las miniaturas se **descargan al repo** (`backend/data/images/`) al armar el
+dataset. El seed guarda rutas locales (`/api/images/...`) y el backend las
+sirve: la UI **no depende** de `images.openfoodfacts.org` en runtime. Si una
+imagen no se pudo bajar o falla al cargar, se muestra un placeholder (hoja).
+
+```bash
+# Solo miniaturas faltantes (reintentable si OFF está lento):
+.\.venv\Scripts\python.exe -m scripts.build_dataset --images-only
+```
+
+Crédito: las fotos de producto provienen de
+[Open Food Facts](https://world.openfoodfacts.org) y se usan bajo licencia
+[Creative Commons Attribution-ShareAlike (CC BY-SA)](https://creativecommons.org/licenses/by-sa/4.0/).
+
 ### Regenerar el dataset
 
 ```bash
 cd backend
-.\.venv\Scripts\python.exe -m scripts.build_dataset            # incremental
+.\.venv\Scripts\python.exe -m scripts.build_dataset            # incremental (+ imágenes)
 .\.venv\Scripts\python.exe -m scripts.build_dataset --dry-run  # solo reporta
 .\.venv\Scripts\python.exe -m scripts.build_dataset --force    # re-baja todo
+.\.venv\Scripts\python.exe -m scripts.build_dataset --images-only  # solo miniaturas
 ```
 
 Después de regenerar, borra `liquiverde.db` y reinicia el backend para reseedear.
@@ -451,7 +472,7 @@ La app se despliega como **un solo servicio** Web en [Render](https://render.com
 - Al arrancar se crea la DB SQLite y se carga el seed (en el plan gratis el
   disco **no es persistente**: cada cold start reseedea).
 
-**URL:** <!-- pega aquí el link de Render, ej. https://liquiverde.onrender.com -->
+**URL:** [https://liquiverde-grupo-lagos.onrender.com/](https://liquiverde-grupo-lagos.onrender.com/)
 
 ### Nota sobre el plan gratis
 

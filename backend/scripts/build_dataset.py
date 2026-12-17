@@ -15,10 +15,14 @@ Uso:
     python -m scripts.build_dataset --dry-run    # no escribe nada, solo reporta
     python -m scripts.build_dataset --limit 3    # solo las 3 primeras categorías
     python -m scripts.build_dataset --force      # re-baja todas, ignora lo guardado
+    python -m scripts.build_dataset --images-only  # solo descarga miniaturas faltantes
 
 OFF tiene un rate limit agresivo en /search: dormimos entre requests y
 reintentamos con backoff creciente ante 503/429. Las categorías que igual queden
 bajo el mínimo se completan con data/manual_products.json (productos a mano).
+
+Las miniaturas se descargan a data/images/ y el seed apunta a /api/images/...
+para no depender de images.openfoodfacts.org en runtime.
 """
 
 from __future__ import annotations
@@ -30,6 +34,7 @@ import random
 import sys
 import time
 from pathlib import Path
+from urllib.parse import urlparse
 
 import httpx
 
@@ -42,12 +47,18 @@ from app.config import settings  # noqa: E402
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 SEED_PATH = DATA_DIR / "products_seed.json"
 MANUAL_PATH = DATA_DIR / "manual_products.json"
+IMAGES_DIR = DATA_DIR / "images"
+IMAGE_SOURCES_PATH = DATA_DIR / "image_sources.json"  # barcode -> URL original OFF
 
 PER_CATEGORY_TARGET = 10  # hasta cuántos nos quedamos por categoría
 MIN_PER_CATEGORY = 4  # bajo esto, completamos con manual_products.json
 RATE_LIMIT_SLEEP_S = 8.0  # pausa entre categorías que sí consultan OFF
 MAX_RETRIES = 5  # reintentos ante 503/429 de OFF
 RETRY_BACKOFF_S = 15.0  # espera base entre reintentos (crece linealmente: 15, 30, 45...)
+IMAGE_MAX_RETRIES = 4
+IMAGE_RETRY_BACKOFF_S = 5.0
+IMAGE_SLEEP_S = 0.8  # pausa entre descargas de miniaturas
+LOCAL_IMAGE_PREFIX = "/api/images/"
 
 FIELDS = ",".join(
     [
@@ -386,6 +397,157 @@ def print_summary(by_cat: dict[str, list[dict]], categories: list[Category]) -> 
     print(f"{'TOTAL':<18} {total:>3}")
 
 
+def _safe_barcode(code: str) -> str:
+    cleaned = "".join(c for c in str(code) if c.isalnum())
+    return cleaned or "unknown"
+
+
+def _image_ext(url: str, content_type: str | None) -> str:
+    path = urlparse(url).path.lower()
+    for ext in (".jpg", ".jpeg", ".png", ".webp", ".gif"):
+        if path.endswith(ext):
+            return ".jpg" if ext == ".jpeg" else ext
+    if content_type:
+        ct = content_type.split(";")[0].strip().lower()
+        if ct in ("image/jpeg", "image/jpg"):
+            return ".jpg"
+        if ct == "image/png":
+            return ".png"
+        if ct == "image/webp":
+            return ".webp"
+        if ct == "image/gif":
+            return ".gif"
+    return ".jpg"
+
+
+def _load_image_sources() -> dict[str, str]:
+    if not IMAGE_SOURCES_PATH.exists():
+        return {}
+    with IMAGE_SOURCES_PATH.open(encoding="utf-8") as f:
+        data = json.load(f)
+    return {str(k): str(v) for k, v in data.items() if v}
+
+
+def _save_image_sources(sources: dict[str, str]) -> None:
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    with IMAGE_SOURCES_PATH.open("w", encoding="utf-8") as f:
+        json.dump(dict(sorted(sources.items())), f, ensure_ascii=False, indent=2)
+
+
+def _local_image_path(barcode: str) -> Path | None:
+    """Devuelve el archivo local si existe (cualquier extensión conocida)."""
+    stem = _safe_barcode(barcode)
+    for ext in (".jpg", ".jpeg", ".png", ".webp", ".gif"):
+        candidate = IMAGES_DIR / f"{stem}{ext}"
+        if candidate.is_file() and candidate.stat().st_size > 0:
+            return candidate
+    return None
+
+
+def _download_one_image(client: httpx.Client, url: str, dest: Path) -> Path | None:
+    for attempt in range(1, IMAGE_MAX_RETRIES + 1):
+        try:
+            resp = client.get(url, follow_redirects=True)
+            if resp.status_code in (429, 500, 502, 503, 504) and attempt < IMAGE_MAX_RETRIES:
+                wait = IMAGE_RETRY_BACKOFF_S * attempt
+                print(f"    . imagen HTTP {resp.status_code}, reintento {attempt} en {wait:.0f}s")
+                time.sleep(wait)
+                continue
+            if resp.status_code != 200:
+                return None
+            ctype = resp.headers.get("content-type", "")
+            if "image" not in ctype and not urlparse(url).path.lower().endswith(
+                (".jpg", ".jpeg", ".png", ".webp", ".gif")
+            ):
+                return None
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            final = dest.with_suffix(_image_ext(url, ctype))
+            final.write_bytes(resp.content)
+            if final.is_file() and final.stat().st_size > 0:
+                return final
+            return None
+        except httpx.HTTPError:
+            if attempt < IMAGE_MAX_RETRIES:
+                wait = IMAGE_RETRY_BACKOFF_S * attempt
+                print(f"    . error de red en imagen, reintento {attempt} en {wait:.0f}s")
+                time.sleep(wait)
+                continue
+            return None
+    return None
+
+
+def localize_images(
+    products: list[dict],
+    *,
+    dry_run: bool = False,
+    force: bool = False,
+) -> tuple[int, int, int]:
+    """Descarga miniaturas a data/images/ y reescribe image_url a /api/images/...
+
+    Returns: (ok_local, descargadas, fallidas).
+    """
+    sources = _load_image_sources()
+    # Registrar URLs remotas actuales para poder reintentar después.
+    for p in products:
+        barcode = str(p.get("barcode") or "")
+        url = p.get("image_url")
+        if barcode and isinstance(url, str) and url.startswith("http"):
+            sources[barcode] = url
+
+    headers = {"User-Agent": settings.off_user_agent}
+    ok = downloaded = failed = 0
+    pending = 0
+
+    with httpx.Client(headers=headers, timeout=settings.off_timeout_s + 20) as client:
+        for i, p in enumerate(products):
+            barcode = str(p.get("barcode") or "")
+            if not barcode:
+                p["image_url"] = None
+                failed += 1
+                continue
+
+            existing = None if force else _local_image_path(barcode)
+            if existing is not None:
+                p["image_url"] = f"{LOCAL_IMAGE_PREFIX}{existing.name}"
+                ok += 1
+                continue
+
+            remote = sources.get(barcode) or (
+                p.get("image_url") if isinstance(p.get("image_url"), str) and p["image_url"].startswith("http") else None
+            )
+            if not remote:
+                p["image_url"] = None
+                failed += 1
+                continue
+
+            pending += 1
+            stem = _safe_barcode(barcode)
+            dest = IMAGES_DIR / f"{stem}{_image_ext(remote, None)}"
+            print(f"  [{pending}] {barcode} ...", flush=True)
+            if dry_run:
+                print("      (dry-run) se descargaría")
+                continue
+
+            saved = _download_one_image(client, remote, dest)
+            if saved is not None:
+                p["image_url"] = f"{LOCAL_IMAGE_PREFIX}{saved.name}"
+                sources[barcode] = remote
+                downloaded += 1
+                ok += 1
+                print(f"      ok -> {saved.name}")
+            else:
+                p["image_url"] = None
+                failed += 1
+                print("      falló")
+
+            if i < len(products) - 1:
+                time.sleep(IMAGE_SLEEP_S)
+
+    if not dry_run:
+        _save_image_sources(sources)
+    return ok, downloaded, failed
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Construye products_seed.json desde OFF.")
     parser.add_argument("--dry-run", action="store_true", help="no escribe el archivo")
@@ -393,7 +555,34 @@ def main() -> None:
     parser.add_argument(
         "--force", action="store_true", help="re-baja todas las categorías (ignora lo guardado)"
     )
+    parser.add_argument(
+        "--images-only",
+        action="store_true",
+        help="solo descarga miniaturas faltantes y actualiza image_url en el seed",
+    )
+    parser.add_argument(
+        "--force-images",
+        action="store_true",
+        help="vuelve a descargar miniaturas aunque ya existan en data/images/",
+    )
     args = parser.parse_args()
+
+    if args.images_only:
+        if not SEED_PATH.exists():
+            print("No hay products_seed.json; corre el dataset completo primero.")
+            return
+        products = json.loads(SEED_PATH.read_text(encoding="utf-8"))
+        print(f"[images-only] {len(products)} productos en el seed.")
+        ok, downloaded, failed = localize_images(
+            products, dry_run=args.dry_run, force=args.force_images
+        )
+        print(f"\nImágenes: {ok} locales, {downloaded} descargadas, {failed} sin imagen.")
+        if not args.dry_run:
+            SEED_PATH.write_text(
+                json.dumps(products, ensure_ascii=False, indent=2), encoding="utf-8"
+            )
+            print(f"Actualizado {SEED_PATH}")
+        return
 
     categories = CATEGORIES[: args.limit] if args.limit > 0 else CATEGORIES
 
@@ -470,6 +659,19 @@ def main() -> None:
 
     n = write_seed(by_cat)
     print(f"\nEscrito {SEED_PATH} ({n} productos).")
+
+    # Miniaturas locales (incremental: solo las que falten en data/images/).
+    products = flatten(by_cat)
+    print("\n=== Miniaturas ===")
+    ok, downloaded, failed = localize_images(
+        products, dry_run=False, force=args.force_images
+    )
+    # Reagrupar por categoría tras reescribir image_url
+    by_cat = {}
+    for p in products:
+        by_cat.setdefault(p.get("category", ""), []).append(p)
+    write_seed(by_cat)
+    print(f"Imágenes: {ok} locales, {downloaded} nuevas, {failed} sin imagen.")
 
 
 if __name__ == "__main__":

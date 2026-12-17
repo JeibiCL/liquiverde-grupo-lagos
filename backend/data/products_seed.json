@@ -18,7 +18,7 @@
       "en:chile"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/292/077/7542/front_es.23.200.jpg",
+    "image_url": "/api/images/7802920777542.jpg",
     "source": "off"
   },
   {
@@ -37,7 +37,7 @@
     "packaging": [
       "es:producto"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/1308/front_es.8.200.jpg",
+    "image_url": "/api/images/7802900001308.jpg",
     "source": "off"
   },
   {
@@ -58,7 +58,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/870/950/1995/front_en.17.200.jpg",
+    "image_url": "/api/images/7808709501995.jpg",
     "source": "off"
   },
   {
@@ -77,7 +77,7 @@
       "en:chile"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/1292/front_en.3.200.jpg",
+    "image_url": "/api/images/7802900001292.jpg",
     "source": "off"
   },
   {
@@ -99,7 +99,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/291/008/3509/front_es.30.200.jpg",
+    "image_url": "/api/images/7802910083509.jpg",
     "source": "off"
   },
   {
@@ -122,7 +122,7 @@
     "packaging": [
       "en:container"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/292/000/9322/front_es.14.200.jpg",
+    "image_url": "/api/images/7802920009322.jpg",
     "source": "off"
   },
   {
@@ -141,7 +141,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/292/000/0084/front_en.3.200.jpg",
+    "image_url": "/api/images/7802920000084.jpg",
     "source": "off"
   },
   {
@@ -163,7 +163,7 @@
       "en:chile"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/291/000/0223/front_es.23.200.jpg",
+    "image_url": "/api/images/7802910000223.jpg",
     "source": "off"
   },
   {
@@ -196,7 +196,7 @@
       "en:can",
       "en:food-can"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/761/303/191/6993/front_en.4.200.jpg",
+    "image_url": "/api/images/7613031916993.jpg",
     "source": "off"
   },
   {
@@ -220,7 +220,7 @@
     "packaging": [
       "es:envase"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/291/000/0971/front_es.34.200.jpg",
+    "image_url": "/api/images/7802910000971.jpg",
     "source": "off"
   },
   {
@@ -239,7 +239,7 @@
     "packaging": [
       "es:producto"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/142/021/0139/front_es.7.200.jpg",
+    "image_url": "/api/images/7801420210139.jpg",
     "source": "off"
   },
   {
@@ -256,7 +256,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/261/500/6551/front_es.23.200.jpg",
+    "image_url": "/api/images/7802615006551.jpg",
     "source": "off"
   },
   {
@@ -273,7 +273,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/311/000/0198/front_es.3.200.jpg",
+    "image_url": "/api/images/7803110000198.jpg",
     "source": "off"
   },
   {
@@ -292,7 +292,7 @@
       "en:argentina"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/465/140/0201/front_es.5.200.jpg",
+    "image_url": "/api/images/7804651400201.jpg",
     "source": "off"
   },
   {
@@ -309,7 +309,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/464/505/0009/front_es.3.200.jpg",
+    "image_url": "/api/images/7804645050009.jpg",
     "source": "off"
   },
   {
@@ -326,7 +326,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/963/720/0301/front_es.3.200.jpg",
+    "image_url": "/api/images/7809637200301.jpg",
     "source": "off"
   },
   {
@@ -347,7 +347,7 @@
     "packaging": [
       "en:plastic"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/464/351/0024/front_es.4.200.jpg",
+    "image_url": "/api/images/7804643510024.jpg",
     "source": "off"
   },
   {
@@ -370,7 +370,7 @@
     "packaging": [
       "en:plastic"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/885/396/900/0046/front_es.4.200.jpg",
+    "image_url": "/api/images/8853969000046.jpg",
     "source": "off"
   },
   {
@@ -387,7 +387,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/311/010/2212/front_es.12.200.jpg",
+    "image_url": "/api/images/7803110102212.jpg",
     "source": "off"
   },
   {
@@ -428,7 +428,7 @@
       "en:plastic",
       "en:bag"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/257/500/4437/front_es.3.200.jpg",
+    "image_url": "/api/images/7802575004437.jpg",
     "source": "off"
   },
   {
@@ -468,7 +468,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/257/501/5662/front_es.5.200.jpg",
+    "image_url": "/api/images/7802575015662.jpg",
     "source": "off"
   },
   {
@@ -489,7 +489,7 @@
       "en:unknown"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/257/501/5600/front_es.23.200.jpg",
+    "image_url": "/api/images/7802575015600.jpg",
     "source": "off"
   },
   {
@@ -510,7 +510,7 @@
       "en:unknown"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/257/500/6035/front_es.15.200.jpg",
+    "image_url": "/api/images/7802575006035.jpg",
     "source": "off"
   },
   {
@@ -529,7 +529,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/257/503/4014/front_en.11.200.jpg",
+    "image_url": "/api/images/7802575034014.jpg",
     "source": "off"
   },
   {
@@ -546,7 +546,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/257/503/4038/front_en.3.200.jpg",
+    "image_url": "/api/images/7802575034038.jpg",
     "source": "off"
   },
   {
@@ -565,7 +565,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/460/822/1811/front_fr.3.200.jpg",
+    "image_url": "/api/images/7804608221811.jpg",
     "source": "off"
   },
   {
@@ -584,7 +584,7 @@
     "packaging": [
       "en:plastic"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/250/000/3023/front_es.4.200.jpg",
+    "image_url": "/api/images/7802500003023.jpg",
     "source": "off"
   },
   {
@@ -607,7 +607,7 @@
     "packaging": [
       "en:plastic"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/257/500/4833/front_es.4.200.jpg",
+    "image_url": "/api/images/7802575004833.jpg",
     "source": "off"
   },
   {
@@ -624,7 +624,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/281/000/2310/front_es.9.200.jpg",
+    "image_url": "/api/images/7802810002310.jpg",
     "source": "off"
   },
   {
@@ -650,7 +650,7 @@
       "en:plastic",
       "en:pet-polyethylene-terephthalate"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/779/027/200/1005/front_es.44.200.jpg",
+    "image_url": "/api/images/7790272001005.jpg",
     "source": "off"
   },
   {
@@ -675,7 +675,7 @@
     "packaging": [
       "en:glass"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/464/796/0528/front_es.21.200.jpg",
+    "image_url": "/api/images/7804647960528.jpg",
     "source": "off"
   },
   {
@@ -692,7 +692,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/461/632/0056/front_en.3.200.jpg",
+    "image_url": "/api/images/7804616320056.jpg",
     "source": "off"
   },
   {
@@ -713,7 +713,7 @@
     "packaging": [
       "en:glass"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/876/090/0461/front_es.13.200.jpg",
+    "image_url": "/api/images/7808760900461.jpg",
     "source": "off"
   },
   {
@@ -730,7 +730,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/876/090/0478/front_fr.3.200.jpg",
+    "image_url": "/api/images/7808760900478.jpg",
     "source": "off"
   },
   {
@@ -751,7 +751,7 @@
     "packaging": [
       "es:producto"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/350/002/0492/front_fr.10.200.jpg",
+    "image_url": "/api/images/7803500020492.jpg",
     "source": "off"
   },
   {
@@ -768,7 +768,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/779/027/200/7694/front_es.26.200.jpg",
+    "image_url": "/api/images/7790272007694.jpg",
     "source": "off"
   },
   {
@@ -787,7 +787,7 @@
       "en:india"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/461/040/1171/front_es.6.200.jpg",
+    "image_url": "/api/images/7804610401171.jpg",
     "source": "off"
   },
   {
@@ -804,7 +804,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/461/632/0179/front_es.3.200.jpg",
+    "image_url": "/api/images/7804616320179.jpg",
     "source": "off"
   },
   {
@@ -823,7 +823,7 @@
     "packaging": [
       "en:plastic"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/150/523/1912/front_es.6.200.jpg",
+    "image_url": "/api/images/7801505231912.jpg",
     "source": "off"
   },
   {
@@ -842,7 +842,7 @@
     "packaging": [
       "en:plastic"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/150/523/1974/front_es.16.200.jpg",
+    "image_url": "/api/images/7801505231974.jpg",
     "source": "off"
   },
   {
@@ -859,7 +859,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/465/534/2507/front_en.3.200.jpg",
+    "image_url": "/api/images/7804655342507.jpg",
     "source": "off"
   },
   {
@@ -878,7 +878,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/350/001/0233/front_en.3.200.jpg",
+    "image_url": "/api/images/7803500010233.jpg",
     "source": "off"
   },
   {
@@ -895,7 +895,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/791/000/4554/front_fr.3.200.jpg",
+    "image_url": "/api/images/7807910004554.jpg",
     "source": "off"
   },
   {
@@ -912,7 +912,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/150/500/0327/front_es.3.200.jpg",
+    "image_url": "/api/images/7801505000327.jpg",
     "source": "off"
   },
   {
@@ -931,7 +931,7 @@
       "en:colombia"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/076/960/244/5427/front_es.3.200.jpg",
+    "image_url": "/api/images/0769602445427.jpg",
     "source": "off"
   },
   {
@@ -950,7 +950,7 @@
     "packaging": [
       "en:bag"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/460/822/0128/front_es.5.200.jpg",
+    "image_url": "/api/images/7804608220128.jpg",
     "source": "off"
   },
   {
@@ -1065,7 +1065,7 @@
       "en:steel",
       "en:tin-plated-steel"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/770/236/700/3917/front_es.106.200.jpg",
+    "image_url": "/api/images/7702367003917.jpg",
     "source": "off"
   },
   {
@@ -1082,7 +1082,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/460/822/3082/front_es.17.200.jpg",
+    "image_url": "/api/images/7804608223082.jpg",
     "source": "off"
   },
   {
@@ -1106,7 +1106,7 @@
     "packaging": [
       "en:can"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/126/800/2033/front_es.16.200.jpg",
+    "image_url": "/api/images/7801268002033.jpg",
     "source": "off"
   },
   {
@@ -1123,7 +1123,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/791/004/0026/front_es.4.200.jpg",
+    "image_url": "/api/images/7807910040026.jpg",
     "source": "off"
   },
   {
@@ -1172,7 +1172,7 @@
     "packaging": [
       "en:metal"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/786/121/240/1572/front_es.4.200.jpg",
+    "image_url": "/api/images/7861212401572.jpg",
     "source": "off"
   },
   {
@@ -1195,7 +1195,7 @@
     "packaging": [
       "es:2"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/464/717/2938/front_es.4.200.jpg",
+    "image_url": "/api/images/7804647172938.jpg",
     "source": "off"
   },
   {
@@ -1215,7 +1215,7 @@
       "en:can",
       "en:food-can"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/791/003/4438/front_fr.4.200.jpg",
+    "image_url": "/api/images/7807910034438.jpg",
     "source": "off"
   },
   {
@@ -1234,7 +1234,7 @@
       "en:ecuador"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/465/140/0164/front_en.14.200.jpg",
+    "image_url": "/api/images/7804651400164.jpg",
     "source": "off"
   },
   {
@@ -1258,7 +1258,7 @@
       "en:unknown"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/770/236/746/3421/front_es.6.200.jpg",
+    "image_url": "/api/images/7702367463421.jpg",
     "source": "off"
   },
   {
@@ -1277,7 +1277,7 @@
     "packaging": [
       "en:canned"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/295/000/2126/front_es.21.200.jpg",
+    "image_url": "/api/images/7802950002126.jpg",
     "source": "off"
   },
   {
@@ -1300,7 +1300,7 @@
       "en:canister",
       "en:paper-and-fibreboard-aluminium"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/280/050/0413/front_es.8.200.jpg",
+    "image_url": "/api/images/7802800500413.jpg",
     "source": "off"
   },
   {
@@ -1319,7 +1319,7 @@
     "packaging": [
       "en:tarro"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/295/000/2171/front_ca.22.200.jpg",
+    "image_url": "/api/images/7802950002171.jpg",
     "source": "off"
   },
   {
@@ -1340,7 +1340,7 @@
     "packaging": [
       "en:can"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/761/303/390/7289/front_es.4.200.jpg",
+    "image_url": "/api/images/7613033907289.jpg",
     "source": "off"
   },
   {
@@ -1357,7 +1357,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/295/000/2133/front_en.7.200.jpg",
+    "image_url": "/api/images/7802950002133.jpg",
     "source": "off"
   },
   {
@@ -1378,7 +1378,7 @@
     "packaging": [
       "en:plastic"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/761/303/283/6740/front_es.4.200.jpg",
+    "image_url": "/api/images/7613032836740.jpg",
     "source": "off"
   },
   {
@@ -1395,7 +1395,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/761/303/220/3795/front_es.13.200.jpg",
+    "image_url": "/api/images/7613032203795.jpg",
     "source": "off"
   },
   {
@@ -1416,7 +1416,7 @@
       "en:chile"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/761/303/283/6641/front_es.9.200.jpg",
+    "image_url": "/api/images/7613032836641.jpg",
     "source": "off"
   },
   {
@@ -1433,7 +1433,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/761/303/220/3122/front_es.4.200.jpg",
+    "image_url": "/api/images/7613032203122.jpg",
     "source": "off"
   },
   {
@@ -1450,7 +1450,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/761/303/283/5811/front_es.3.200.jpg",
+    "image_url": "/api/images/7613032835811.jpg",
     "source": "off"
   },
   {
@@ -1469,7 +1469,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/292/000/0930/front_es.21.200.jpg",
+    "image_url": "/api/images/7802920000930.jpg",
     "source": "off"
   },
   {
@@ -1486,7 +1486,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/1407/front_es.39.200.jpg",
+    "image_url": "/api/images/7802900001407.jpg",
     "source": "off"
   },
   {
@@ -1508,7 +1508,7 @@
       "en:chile"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/293/000/5352/front_es.28.200.jpg",
+    "image_url": "/api/images/7802930005352.jpg",
     "source": "off"
   },
   {
@@ -1529,7 +1529,7 @@
     "packaging": [
       "en:plastic"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/761/303/646/7339/front_es.16.200.jpg",
+    "image_url": "/api/images/7613036467339.jpg",
     "source": "off"
   },
   {
@@ -1546,7 +1546,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/4521/front_en.9.200.jpg",
+    "image_url": "/api/images/7802900004521.jpg",
     "source": "off"
   },
   {
@@ -1566,7 +1566,7 @@
       "en:plastic",
       "es:producto"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/290/023/0227/front_es.14.200.jpg",
+    "image_url": "/api/images/7802900230227.jpg",
     "source": "off"
   },
   {
@@ -1583,7 +1583,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/290/013/0114/front_es.25.200.jpg",
+    "image_url": "/api/images/7802900130114.jpg",
     "source": "off"
   },
   {
@@ -1604,7 +1604,7 @@
     "packaging": [
       "en:plastic"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/292/000/9070/front_es.4.200.jpg",
+    "image_url": "/api/images/7802920009070.jpg",
     "source": "off"
   },
   {
@@ -1623,7 +1623,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/761/303/646/4963/front_en.9.200.jpg",
+    "image_url": "/api/images/7613036464963.jpg",
     "source": "off"
   },
   {
@@ -1640,7 +1640,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/291/000/7062/front_en.54.200.jpg",
+    "image_url": "/api/images/7802910007062.jpg",
     "source": "off"
   },
   {
@@ -1660,7 +1660,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/012/017/0163/front_en.5.200.jpg",
+    "image_url": "/api/images/7800120170163.jpg",
     "source": "off"
   },
   {
@@ -1683,7 +1683,7 @@
     "packaging": [
       "en:box"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/400/000/1431/front_es.27.200.jpg",
+    "image_url": "/api/images/7804000001431.jpg",
     "source": "off"
   },
   {
@@ -1704,7 +1704,7 @@
     "packaging": [
       "fr:carton-box"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/012/016/9235/front_es.9.200.jpg",
+    "image_url": "/api/images/7800120169235.jpg",
     "source": "off"
   },
   {
@@ -1721,7 +1721,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/221/530/3388/front_es.6.200.jpg",
+    "image_url": "/api/images/7802215303388.jpg",
     "source": "off"
   },
   {
@@ -1743,7 +1743,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/012/016/2212/front_en.3.200.jpg",
+    "image_url": "/api/images/7800120162212.jpg",
     "source": "off"
   },
   {
@@ -1760,7 +1760,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/012/016/9204/front_es.14.200.jpg",
+    "image_url": "/api/images/7800120169204.jpg",
     "source": "off"
   },
   {
@@ -1779,7 +1779,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/012/017/0170/front_en.15.200.jpg",
+    "image_url": "/api/images/7800120170170.jpg",
     "source": "off"
   },
   {
@@ -1796,7 +1796,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/012/016/9242/front_fr.3.200.jpg",
+    "image_url": "/api/images/7800120169242.jpg",
     "source": "off"
   },
   {
@@ -1822,7 +1822,7 @@
       "en:plastic",
       "en:pp-polypropylene"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/791/003/7149/front_es.3.200.jpg",
+    "image_url": "/api/images/7807910037149.jpg",
     "source": "off"
   },
   {
@@ -1849,7 +1849,7 @@
       "en:bag",
       "en:box"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/761/328/752/1507/front_es.21.200.jpg",
+    "image_url": "/api/images/7613287521507.jpg",
     "source": "off"
   },
   {
@@ -1868,7 +1868,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/223/008/6648/front_en.37.200.jpg",
+    "image_url": "/api/images/7802230086648.jpg",
     "source": "off"
   },
   {
@@ -1889,7 +1889,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/352/014/0026/front_es.24.200.jpg",
+    "image_url": "/api/images/7803520140026.jpg",
     "source": "off"
   },
   {
@@ -1908,7 +1908,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/775/072/700/6665/front_es.19.200.jpg",
+    "image_url": "/api/images/7750727006665.jpg",
     "source": "off"
   },
   {
@@ -1935,7 +1935,7 @@
       "en:pp-5-polypropylene",
       "en:bag"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/221/550/5287/front_es.22.200.jpg",
+    "image_url": "/api/images/7802215505287.jpg",
     "source": "off"
   },
   {
@@ -1952,7 +1952,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/221/550/4594/front_es.3.200.jpg",
+    "image_url": "/api/images/7802215504594.jpg",
     "source": "off"
   },
   {
@@ -1969,7 +1969,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/222/568/8475/front_es.26.200.jpg",
+    "image_url": "/api/images/7802225688475.jpg",
     "source": "off"
   },
   {
@@ -1986,7 +1986,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/222/568/9847/front_es.10.200.jpg",
+    "image_url": "/api/images/7802225689847.jpg",
     "source": "off"
   },
   {
@@ -2003,7 +2003,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/221/551/1011/front_es.21.200.jpg",
+    "image_url": "/api/images/7802215511011.jpg",
     "source": "off"
   },
   {
@@ -2023,7 +2023,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/221/550/1623/front_en.5.200.jpg",
+    "image_url": "/api/images/7802215501623.jpg",
     "source": "off"
   },
   {
@@ -2051,7 +2051,7 @@
       "en:pp-5-polypropylene",
       "en:bag"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/221/550/2514/front_es.32.200.jpg",
+    "image_url": "/api/images/7802215502514.jpg",
     "source": "off"
   },
   {
@@ -2072,7 +2072,7 @@
     "packaging": [
       "es:producto"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/292/020/3300/front_es.18.200.jpg",
+    "image_url": "/api/images/7802920203300.jpg",
     "source": "off"
   },
   {
@@ -2094,7 +2094,7 @@
     "packaging": [
       "es:producto"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/290/012/1013/front_es.4.200.jpg",
+    "image_url": "/api/images/7802900121013.jpg",
     "source": "off"
   },
   {
@@ -2115,7 +2115,7 @@
     "packaging": [
       "en:plastic"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/292/000/1326/front_es.8.200.jpg",
+    "image_url": "/api/images/7802920001326.jpg",
     "source": "off"
   },
   {
@@ -2140,7 +2140,7 @@
     "packaging": [
       "en:paper"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/292/020/2105/front_es.23.200.jpg",
+    "image_url": "/api/images/7802920202105.jpg",
     "source": "off"
   },
   {
@@ -2161,7 +2161,7 @@
       "en:chile"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/870/950/4347/front_es.3.200.jpg",
+    "image_url": "/api/images/7808709504347.jpg",
     "source": "off"
   },
   {
@@ -2178,7 +2178,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/291/000/6324/front_fr.3.200.jpg",
+    "image_url": "/api/images/7802910006324.jpg",
     "source": "off"
   },
   {
@@ -2197,7 +2197,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/060/611/033/3375/front_fr.3.200.jpg",
+    "image_url": "/api/images/0606110333375.jpg",
     "source": "off"
   },
   {
@@ -2214,7 +2214,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/291/000/9172/front_es.9.200.jpg",
+    "image_url": "/api/images/7802910009172.jpg",
     "source": "off"
   },
   {
@@ -2231,7 +2231,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/870/950/2626/front_fr.3.200.jpg",
+    "image_url": "/api/images/7808709502626.jpg",
     "source": "off"
   },
   {
@@ -2250,7 +2250,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/870/950/3272/front_es.3.200.jpg",
+    "image_url": "/api/images/7808709503272.jpg",
     "source": "off"
   },
   {
@@ -2267,7 +2267,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/791/003/6296/front_fr.3.200.jpg",
+    "image_url": "/api/images/7807910036296.jpg",
     "source": "off"
   },
   {
@@ -2284,7 +2284,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/416/500/0089/front_es.3.200.jpg",
+    "image_url": "/api/images/7804165000089.jpg",
     "source": "off"
   },
   {
@@ -2371,7 +2371,7 @@
       "en:chile"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/162/000/1841/front_es.3.200.jpg",
+    "image_url": "/api/images/7801620001841.jpg",
     "source": "off"
   },
   {
@@ -2388,7 +2388,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/390/800/6173/front_es.3.200.jpg",
+    "image_url": "/api/images/7803908006173.jpg",
     "source": "off"
   },
   {
@@ -2407,7 +2407,7 @@
       "en:chile"
     ],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/162/000/6655/front_fr.3.200.jpg",
+    "image_url": "/api/images/7801620006655.jpg",
     "source": "off"
   },
   {
@@ -2431,7 +2431,7 @@
     "packaging": [
       "en:plastic"
     ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/162/000/6624/front_es.4.200.jpg",
+    "image_url": "/api/images/7801620006624.jpg",
     "source": "off"
   },
   {
@@ -2450,7 +2450,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/281/000/6592/front_es.15.200.jpg",
+    "image_url": "/api/images/7802810006592.jpg",
     "source": "off"
   },
   {
@@ -2467,7 +2467,7 @@
     "labels": [],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/282/070/0053/front_es.4.200.jpg",
+    "image_url": "/api/images/7802820700053.jpg",
     "source": "off"
   },
   {
@@ -2486,7 +2486,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/465/802/0327/front_es.8.200.jpg",
+    "image_url": "/api/images/7804658020327.jpg",
     "source": "off"
   },
   {
@@ -2505,7 +2505,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/280/057/6456/front_en.3.200.jpg",
+    "image_url": "/api/images/7802800576456.jpg",
     "source": "off"
   },
   {
@@ -2524,7 +2524,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/281/000/6325/front_es.8.200.jpg",
+    "image_url": "/api/images/7802810006325.jpg",
     "source": "off"
   },
   {
@@ -2543,7 +2543,7 @@
     ],
     "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/281/005/3107/front_es.3.200.jpg",
+    "image_url": "/api/images/7802810053107.jpg",
     "source": "off"
   }
 ]
