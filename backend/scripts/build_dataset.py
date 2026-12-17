@@ -74,6 +74,61 @@ LABEL_PREMIUM_MARKERS = (
     "en:fairtrade-international",
 )
 
+# Limpieza de ruido de OFF: palabras/frases que descalifican un producto para
+# la presentación fina de la categoría. OFF etiqueta mal (Coca-Cola Zero en
+# "sugars", leches saborizadas/proteicas en "milks"). Se busca en
+# nombre+marca (minúsculas, sin acentos).
+EXCLUDE_KEYWORDS: dict[str, tuple[str, ...]] = {
+    "leche-1l": (
+        "chocolate",
+        "sabor",
+        "flavour",
+        "flavor",
+        "proteina",
+        "protein",
+        "zero",
+        "kefir",
+        "avena",
+        "berries",
+        "frutilla",
+        "vainilla",
+        "banana",
+        "yogurt",
+        "yoghurt",
+        "yogur",
+        "yogu",  # bebidas tipo Yogu Yogu
+        "polvo",  # no es presentación 1 L líquida
+        "mama",  # fórmulas / leches maternales
+        "maternal",
+    ),
+    "azucar-1kg": (
+        "zero",
+        "coca",
+        "cola",
+        "bebida",
+        "gaseosa",
+        "sprite",
+        "fanta",
+        "refresco",
+        "soft drink",
+    ),
+}
+
+
+def _fold(text: str) -> str:
+    """Minúsculas + sin acentos simples, para matching robusto."""
+    table = str.maketrans("áéíóúüñÁÉÍÓÚÜÑ", "aeiouunAEIOUUN")
+    return text.translate(table).lower()
+
+
+def matches_category(cat: Category, name: str, brand: str | None = None) -> bool:
+    """False si el producto es ruido de OFF para esa categoría."""
+    banned = EXCLUDE_KEYWORDS.get(cat.slug)
+    if not banned:
+        return True
+    haystack = _fold(f"{name} {brand or ''}")
+    return not any(_fold(kw) in haystack for kw in banned)
+
 
 def _norm_grade(grade: str | None) -> str | None:
     if not grade:
@@ -169,10 +224,15 @@ def fetch_category(client: httpx.Client, cat: Category) -> list[dict]:
 
     out: list[dict] = []
     seen_barcodes: set[str] = set()
+    skipped = 0
     for rp in raw_products:
         barcode = str(rp.get("code") or "").strip()
         name = (rp.get("product_name") or "").strip()
+        brand = (rp.get("brands") or "").split(",")[0].strip() or None
         if not barcode or not name or barcode in seen_barcodes:
+            continue
+        if not matches_category(cat, name, brand):
+            skipped += 1
             continue
         seen_barcodes.add(barcode)
 
@@ -189,7 +249,7 @@ def fetch_category(client: httpx.Client, cat: Category) -> list[dict]:
                 cat,
                 barcode=barcode,
                 name=name,
-                brand=(rp.get("brands") or "").split(",")[0].strip() or None,
+                brand=brand,
                 ecoscore_score=ecoscore_score,
                 ecoscore_grade=ecoscore_grade,
                 nutriscore_grade=_norm_grade(rp.get("nutriscore_grade")),
@@ -202,6 +262,8 @@ def fetch_category(client: httpx.Client, cat: Category) -> list[dict]:
         )
         if len(out) >= PER_CATEGORY_TARGET:
             break
+    if skipped:
+        print(f"    · limpieza: {skipped} productos excluidos por nombre/marca")
     return out
 
 
@@ -248,6 +310,34 @@ def load_existing_seed() -> dict[str, list[dict]]:
     for p in data:
         by_cat.setdefault(p.get("category", ""), []).append(p)
     return by_cat
+
+
+def purge_incompatible(by_cat: dict[str, list[dict]]) -> tuple[int, set[str]]:
+    """Saca del seed productos OFF que no pasan el filtro de categoría.
+
+    Así, al re-correr el script en modo incremental, las categorías tocadas se
+    vuelven a consultar a OFF (para rellenar con productos limpios). Los
+    `manual` no se tocan (ya son curados a mano).
+
+    Returns: (n° removidos, set de slugs que perdieron al menos un producto).
+    """
+    removed = 0
+    dirty: set[str] = set()
+    for slug, prods in list(by_cat.items()):
+        cat = CATEGORIES_BY_SLUG.get(slug)
+        if cat is None:
+            continue
+        kept: list[dict] = []
+        for p in prods:
+            if p.get("source") == "manual" or matches_category(
+                cat, p.get("name", ""), p.get("brand")
+            ):
+                kept.append(p)
+            else:
+                removed += 1
+                dirty.add(slug)
+        by_cat[slug] = kept
+    return removed, dirty
 
 
 def flatten(by_cat: dict[str, list[dict]]) -> list[dict]:
@@ -309,14 +399,28 @@ def main() -> None:
 
     # Partimos del seed existente: así solo completamos lo que falta.
     by_cat = load_existing_seed()
+    dirty: set[str] = set()
     if by_cat and not args.force:
         print(f"[incremental] seed previo con {sum(len(v) for v in by_cat.values())} productos.")
+        n_purged, dirty = purge_incompatible(by_cat)
+        if n_purged:
+            print(f"[limpieza] {n_purged} productos OFF fuera de categoría: {', '.join(sorted(dirty))}")
+            if not args.dry_run:
+                write_seed(by_cat)
 
     headers = {"User-Agent": settings.off_user_agent}
     with httpx.Client(headers=headers, timeout=settings.off_timeout_s + 25) as client:
         for i, cat in enumerate(categories):
             existing = by_cat.get(cat.slug, [])
-            if not args.force and _off_count(existing) >= MIN_PER_CATEGORY:
+            # Re-baja si: --force, la limpieza sacó ruido, o la categoría quedó
+            # bajo el mínimo (cuenta OFF+manual). Si ya hay ≥MIN con fallback
+            # manual, no insistimos en OFF en cada corrida.
+            needs_fetch = (
+                args.force
+                or cat.slug in dirty
+                or len(existing) < MIN_PER_CATEGORY
+            )
+            if not needs_fetch:
                 print(
                     f"[{i + 1}/{len(categories)}] {cat.slug} -> ya tiene "
                     f"{_off_count(existing)} de OFF, se salta."
@@ -330,7 +434,15 @@ def main() -> None:
                 print(f"    ! error consultando OFF: {exc}")
                 prods = []
 
-            # Fallback manual si OFF no alcanzó el mínimo (evita categorías vacías).
+            # Si OFF falló o no trajo nada, NO pisar productos limpios que ya teníamos.
+            existing_off = [p for p in existing if p.get("source") == "off"]
+            if not prods and existing_off:
+                print(
+                    f"    · OFF vacío/falló; se conservan {len(existing_off)} productos OFF limpios"
+                )
+                prods = list(existing_off)
+
+            # Fallback manual si aún no alcanzamos el mínimo (evita categorías vacías).
             if len(prods) < MIN_PER_CATEGORY:
                 have = {p["barcode"] for p in prods}
                 manual = [m for m in load_manual(cat.slug) if m["barcode"] not in have]

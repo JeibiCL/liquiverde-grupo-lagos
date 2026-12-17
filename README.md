@@ -13,7 +13,9 @@ dentro de un presupuesto.
 - **Frontend:** React + Vite (pendiente)
 - **Datos:** dataset semi-sintético derivado de [Open Food Facts](https://world.openfoodfacts.org) (OFF)
 
-## Correr el backend (local)
+## Correr local
+
+### Backend
 
 ```bash
 cd backend
@@ -33,6 +35,16 @@ python -m venv .venv
 
 En el primer arranque, si la tabla está vacía, se carga `backend/data/products_seed.json`.
 
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Abre `http://localhost:5173`. Vite proxya `/api` al backend en el puerto 8000 (hay que tener el backend levantado).
+
 ## Datos: origen, precios y transparencia
 
 Esto es importante leerlo antes de interpretar los números de la app.
@@ -43,6 +55,22 @@ El catálogo se arma con `backend/scripts/build_dataset.py`, que consulta Open
 Food Facts por categoría y guarda el resultado en `backend/data/products_seed.json`
 (se commitea; la app no depende de OFF en runtime). El script es incremental:
 reintenta ante los 503/429 de OFF y guarda lo que va bajando.
+
+### Limpieza de datos de OFF
+
+Las categorías de OFF son más amplias que nuestras presentaciones finas
+(p. ej. `en:milks` mezcla leche natural con saborizadas/proteicas; `en:sugars`
+puede traer bebidas “zero azúcar”). El script aplica un **filtro por
+nombre/marca** antes de aceptar un producto:
+
+| Categoría | Se excluye si el nombre/marca contiene… |
+|---|---|
+| `leche-1l` | chocolate, sabor, proteína, zero, kefir, avena, yogurt, polvo, mamá… |
+| `azucar-1kg` | zero, coca, cola, bebida, gaseosa… |
+
+Al re-correr el script, se **purga** el seed de productos que ya no pasan el
+filtro y se vuelven a consultar esas categorías. Es una limpieza heurística:
+sigue siendo posible que OFF traiga ruido residual.
 
 Cada producto expone un campo **`source`** en la API:
 

@@ -1,17 +1,22 @@
 [
   {
     "barcode": "7802920777542",
-    "name": "Leche Entera Natural Caja",
+    "name": "Leche Entera",
     "brand": "Colun",
     "category": "leche-1l",
     "price_clp": 1200,
     "net_amount": 1.0,
     "net_unit": "l",
-    "ecoscore_score": 33.0,
+    "ecoscore_score": 35.0,
     "ecoscore_grade": "d",
     "nutriscore_grade": "b",
-    "labels": [],
-    "origins": [],
+    "labels": [
+      "en:no-gluten",
+      "es:GRASS FED Alimentadas a pasto"
+    ],
+    "origins": [
+      "en:chile"
+    ],
     "packaging": [],
     "image_url": "https://images.openfoodfacts.org/images/products/780/292/077/7542/front_es.23.200.jpg",
     "source": "off"
@@ -36,28 +41,6 @@
     "source": "off"
   },
   {
-    "barcode": "7802920777214",
-    "name": "Leche Larga Vida Chocolate Caja",
-    "brand": "Colun",
-    "category": "leche-1l",
-    "price_clp": 1180,
-    "net_amount": 1.0,
-    "net_unit": "l",
-    "ecoscore_score": 49.0,
-    "ecoscore_grade": "c",
-    "nutriscore_grade": "e",
-    "labels": [
-      "en:no-colorings",
-      "es:No vegan"
-    ],
-    "origins": [],
-    "packaging": [
-      "en:tetra-pak"
-    ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/292/077/7214/front_en.32.200.jpg",
-    "source": "off"
-  },
-  {
     "barcode": "7808709501995",
     "name": "Surlat Sin Lactosa Balance Perfecto Rica & Liviana 0% Grasa Descremada",
     "brand": "Surlat",
@@ -76,32 +59,6 @@
     "origins": [],
     "packaging": [],
     "image_url": "https://images.openfoodfacts.org/images/products/780/870/950/1995/front_en.17.200.jpg",
-    "source": "off"
-  },
-  {
-    "barcode": "7802900056070",
-    "name": "Leche de chocolate",
-    "brand": "Soprole",
-    "category": "leche-1l",
-    "price_clp": 1000,
-    "net_amount": 1.0,
-    "net_unit": "l",
-    "ecoscore_score": 45.0,
-    "ecoscore_grade": "c",
-    "nutriscore_grade": "c",
-    "labels": [
-      "en:calcium-source",
-      "en:contains-milk",
-      "es:natural",
-      "es:Chocolate"
-    ],
-    "origins": [
-      "en:chile"
-    ],
-    "packaging": [
-      "en:tetra-pak"
-    ],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/290/005/6070/front_es.4.200.jpg",
     "source": "off"
   },
   {
@@ -146,58 +103,124 @@
     "source": "off"
   },
   {
-    "barcode": "7802900001520",
-    "name": "Leche Proteína Chocolate",
-    "brand": "Soprole",
+    "barcode": "7802920009322",
+    "name": "leche",
+    "brand": "Colun",
     "category": "leche-1l",
-    "price_clp": 1080,
+    "price_clp": 1040,
     "net_amount": 1.0,
     "net_unit": "l",
     "ecoscore_score": 38.0,
     "ecoscore_grade": "d",
-    "nutriscore_grade": "d",
+    "nutriscore_grade": "b",
     "labels": [
-      "en:no-gluten"
-    ],
-    "origins": [],
-    "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/1520/front_es.30.200.jpg",
-    "source": "off"
-  },
-  {
-    "barcode": "7802900003975",
-    "name": "Leche con Avena",
-    "brand": "Soprole",
-    "category": "leche-1l",
-    "price_clp": 1190,
-    "net_amount": 1.0,
-    "net_unit": "l",
-    "ecoscore_score": 38.0,
-    "ecoscore_grade": "d",
-    "nutriscore_grade": "c",
-    "labels": [],
-    "origins": [],
-    "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/3975/front_es.18.200.jpg",
-    "source": "off"
-  },
-  {
-    "barcode": "7802900003371",
-    "name": "Kefir Berries",
-    "brand": "Soprole",
-    "category": "leche-1l",
-    "price_clp": 1070,
-    "net_amount": 1.0,
-    "net_unit": "l",
-    "ecoscore_score": 38.0,
-    "ecoscore_grade": "d",
-    "nutriscore_grade": "c",
-    "labels": [
+      "en:fsc",
+      "en:fsc-mix",
       "en:no-lactose"
     ],
     "origins": [],
+    "packaging": [
+      "en:container"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/292/000/9322/front_es.14.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802920000084",
+    "name": "Leche Descremada Natural Caja",
+    "brand": "Colun",
+    "category": "leche-1l",
+    "price_clp": 1040,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 38.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "b",
+    "labels": [
+      "en:contains-milk"
+    ],
+    "origins": [],
     "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/3371/front_es.6.200.jpg",
+    "image_url": "https://images.openfoodfacts.org/images/products/780/292/000/0084/front_en.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802910000223",
+    "name": "Leche Semidescremada Sin Lactosa",
+    "brand": "Loncoleche",
+    "category": "leche-1l",
+    "price_clp": 1410,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 51.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": "b",
+    "labels": [
+      "en:no-gluten",
+      "en:no-lactose"
+    ],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/291/000/0223/front_es.23.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7613031916993",
+    "name": "Leche Entera",
+    "brand": "Nestlé",
+    "category": "leche-1l",
+    "price_clp": 1430,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": -18.0,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [
+      "en:sustainable",
+      "en:no-gluten",
+      "en:sustainable-farming",
+      "en:enriched-with-calcium",
+      "en:rich-in-vitamin-c",
+      "en:rich-in-vitamin-a",
+      "en:rich-in-vitamin-d"
+    ],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [
+      "en:metal",
+      "en:recyclable-metals",
+      "en:aluminium",
+      "en:can",
+      "en:food-can"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/191/6993/front_en.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802910000971",
+    "name": "SIN LACTOSA",
+    "brand": "Lonco Leche",
+    "category": "leche-1l",
+    "price_clp": 1460,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 38.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "b",
+    "labels": [
+      "en:no-gluten",
+      "en:fsc",
+      "en:fsc-mix",
+      "en:no-lactose"
+    ],
+    "origins": [],
+    "packaging": [
+      "es:envase"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/291/000/0971/front_es.34.200.jpg",
     "source": "off"
   },
   {
@@ -890,23 +913,6 @@
     "origins": [],
     "packaging": [],
     "image_url": "https://images.openfoodfacts.org/images/products/780/150/500/0327/front_es.3.200.jpg",
-    "source": "off"
-  },
-  {
-    "barcode": "7801610350652",
-    "name": "Coca-Cola Zero Azucar",
-    "brand": "Coca-Cola",
-    "category": "azucar-1kg",
-    "price_clp": 1340,
-    "net_amount": 1.0,
-    "net_unit": "kg",
-    "ecoscore_score": null,
-    "ecoscore_grade": null,
-    "nutriscore_grade": "c",
-    "labels": [],
-    "origins": [],
-    "packaging": [],
-    "image_url": "https://images.openfoodfacts.org/images/products/780/161/035/0652/front_es.22.200.jpg",
     "source": "off"
   },
   {
