@@ -107,6 +107,20 @@ Cada score incluye además una **confianza** (0–1): la fracción de dimensione
 vienen de dato real (económico con precio, ambiental sin estimación, social con
 Nutri-Score). Sirve para mostrar en la UI "dato completo / parcial".
 
+### Limitación conocida de la re-normalización
+
+Como una dimensión faltante no cuenta como 0 sino que se re-normaliza, un producto
+con un Nutri-Score **regular** puede terminar con un total un poco **más bajo** que
+uno sin ningún dato social. Ejemplo real del dataset (arroz Banquete):
+
+- Con Nutri-Score `b` (S = 45): total ≈ **51.9**
+- Sin dato social (S = None, re-normalizado sobre económico + ambiental): total ≈ **54.2**
+
+Es un trade-off aceptado de re-normalizar en vez de castigar con 0: el producto sin
+dato "se beneficia" de no arrastrar una social mediocre. Para eso está el campo de
+**confianza**, que en el primer caso es 1.0 (dato completo) y en el segundo 0.67
+(parcial): el total hay que leerlo junto con la confianza, no solo.
+
 ## Regenerar el dataset
 
 ```bash
