@@ -1,0 +1,22 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: sqlite:////data/liquiverde.db
+      CORS_ORIGINS: http://localhost:8080
+      OFF_USER_AGENT: LiquiVerde/0.1 (docker@localhost)
+    volumes:
+      - sqlite_data:/data
+    # Solo la red interna; el navegador habla con nginx en :8080
+    expose:
+      - "8000"
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+
+volumes:
+  sqlite_data:

@@ -102,7 +102,26 @@ Abre [http://localhost:5173](http://localhost:5173).
 Vite proxya `/api` → `http://127.0.0.1:8000`, así que no hace falta configurar
 CORS a mano en desarrollo (igual el backend lo tiene habilitado para ese origen).
 
-### 3. Tests del backend
+### 3. Con Docker (todo junto)
+
+Requisito: [Docker Desktop](https://www.docker.com/products/docker-desktop/) (o Docker Engine + Compose).
+
+Desde la raíz del repo:
+
+```bash
+docker compose up --build
+```
+
+La app queda en [http://localhost:8080](http://localhost:8080).
+
+- **frontend**: build de Vite servido con nginx; `/api` se proxea al backend (sin CORS).
+- **backend**: uvicorn + seed al primer arranque.
+- **SQLite**: volumen Docker `sqlite_data` (persiste entre reinicios).
+
+Para bajarlo: `Ctrl+C` o `docker compose down`.  
+Para borrar también la base: `docker compose down -v`.
+
+### 4. Tests del backend
 
 Hay **63 tests** que cubren:
 
@@ -423,7 +442,6 @@ timeout.
 
 - Sliders de pesos en el frontend
 - Ítems opcionales en la mochila (“saltar” un grupo)
-- Docker Compose
 - Validar rangos de precio contra Lider/Jumbo/Unimarc
 - Ampliar filtros de limpieza por categoría
 - Deploy
