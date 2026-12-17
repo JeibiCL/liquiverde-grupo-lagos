@@ -1,0 +1,2543 @@
+[
+  {
+    "barcode": "7802920777542",
+    "name": "Leche Entera Natural Caja",
+    "brand": "Colun",
+    "category": "leche-1l",
+    "price_clp": 1200,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 33.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/292/077/7542/front_es.23.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802900001308",
+    "name": "Leche Natural Entera",
+    "brand": "Soprole",
+    "category": "leche-1l",
+    "price_clp": 1250,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 33.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "c",
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "es:producto"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/1308/front_es.8.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802920777214",
+    "name": "Leche Larga Vida Chocolate Caja",
+    "brand": "Colun",
+    "category": "leche-1l",
+    "price_clp": 1180,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 49.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": "e",
+    "labels": [
+      "en:no-colorings",
+      "es:No vegan"
+    ],
+    "origins": [],
+    "packaging": [
+      "en:tetra-pak"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/292/077/7214/front_en.32.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7808709501995",
+    "name": "Surlat Sin Lactosa Balance Perfecto Rica & Liviana 0% Grasa Descremada",
+    "brand": "Surlat",
+    "category": "leche-1l",
+    "price_clp": 1410,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 38.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "b",
+    "labels": [
+      "en:fsc",
+      "en:fsc-mix",
+      "en:no-lactose"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/870/950/1995/front_en.17.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802900056070",
+    "name": "Leche de chocolate",
+    "brand": "Soprole",
+    "category": "leche-1l",
+    "price_clp": 1000,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 45.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": "c",
+    "labels": [
+      "en:calcium-source",
+      "en:contains-milk",
+      "es:natural",
+      "es:Chocolate"
+    ],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [
+      "en:tetra-pak"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/290/005/6070/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802900001292",
+    "name": "LECHE NATURAL SEMIDESCREMADA",
+    "brand": "Soprole",
+    "category": "leche-1l",
+    "price_clp": 1410,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 40.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/1292/front_en.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802910083509",
+    "name": "Leche Descremada Natural sin Lactosa",
+    "brand": "Loncoleche",
+    "category": "leche-1l",
+    "price_clp": 1290,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 41.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "b",
+    "labels": [
+      "en:no-gluten",
+      "en:fsc",
+      "en:no-lactose",
+      "en:fsc-mix"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/291/008/3509/front_es.30.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802900001520",
+    "name": "Leche Proteína Chocolate",
+    "brand": "Soprole",
+    "category": "leche-1l",
+    "price_clp": 1080,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 38.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "d",
+    "labels": [
+      "en:no-gluten"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/1520/front_es.30.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802900003975",
+    "name": "Leche con Avena",
+    "brand": "Soprole",
+    "category": "leche-1l",
+    "price_clp": 1190,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 38.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "c",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/3975/front_es.18.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802900003371",
+    "name": "Kefir Berries",
+    "brand": "Soprole",
+    "category": "leche-1l",
+    "price_clp": 1070,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 38.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "c",
+    "labels": [
+      "en:no-lactose"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/3371/front_es.6.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7801420210139",
+    "name": "Arroz Grado 2 Grano Largo Bolsa",
+    "brand": "Tucapel",
+    "category": "arroz-1kg",
+    "price_clp": 2190,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 40.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "es:producto"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/142/021/0139/front_es.7.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802615006551",
+    "name": "Arroz Largo Ancho",
+    "brand": "Miraflores",
+    "category": "arroz-1kg",
+    "price_clp": 2150,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 40.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/261/500/6551/front_es.23.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7803110000198",
+    "name": "Arroz premium grado 1",
+    "brand": "Banquete",
+    "category": "arroz-1kg",
+    "price_clp": 1940,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 40.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/311/000/0198/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804651400201",
+    "name": "Arroz Grado 1 Grano Largo Bolsa",
+    "brand": "La Romana",
+    "category": "arroz-1kg",
+    "price_clp": 1350,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 42.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [
+      "en:argentina"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/465/140/0201/front_es.5.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804645050009",
+    "name": "Arroz seleccionado grado 2",
+    "brand": "Homar alimentos",
+    "category": "arroz-1kg",
+    "price_clp": 1290,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 40.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/464/505/0009/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7809637200301",
+    "name": "Arroz",
+    "brand": "Líder",
+    "category": "arroz-1kg",
+    "price_clp": 2000,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 40.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/963/720/0301/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804643510024",
+    "name": "Arroz seleccionado grano largo delgado",
+    "brand": "Doña lupe",
+    "category": "arroz-1kg",
+    "price_clp": 2130,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 45.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": null,
+    "labels": [
+      "es:Arroz"
+    ],
+    "origins": [],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/464/351/0024/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "8853969000046",
+    "name": "arroz con aroma jazmin",
+    "brand": "yang's brand",
+    "category": "arroz-1kg",
+    "price_clp": 2160,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 45.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": null,
+    "labels": [
+      "es:Arroz"
+    ],
+    "origins": [
+      "en:thailand"
+    ],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/885/396/900/0046/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7803110102212",
+    "name": "Arroz Grado 1 Grano Largo Bolsa",
+    "brand": "Banquete",
+    "category": "arroz-1kg",
+    "price_clp": 1590,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 40.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/311/010/2212/front_es.12.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7808743605826",
+    "name": "Arroz (Lider)",
+    "brand": "Lider",
+    "category": "arroz-1kg",
+    "price_clp": 1740,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 40.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "en:bag"
+    ],
+    "image_url": null,
+    "source": "off"
+  },
+  {
+    "barcode": "7802575004437",
+    "name": "Spaghetti N°5",
+    "brand": "Carozzi",
+    "category": "fideos-400g",
+    "price_clp": 1220,
+    "net_amount": 0.4,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "a",
+    "labels": [],
+    "origins": [
+      "en:unknown"
+    ],
+    "packaging": [
+      "en:plastic",
+      "en:bag"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/257/500/4437/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802575002235",
+    "name": "Espirales N°49",
+    "brand": "Carozzi",
+    "category": "fideos-400g",
+    "price_clp": 1300,
+    "net_amount": 0.4,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:source-of-proteins"
+    ],
+    "origins": [
+      "en:unknown"
+    ],
+    "packaging": [],
+    "image_url": null,
+    "source": "off"
+  },
+  {
+    "barcode": "7802575015662",
+    "name": "Lasagna Precocida",
+    "brand": "carozzi",
+    "category": "fideos-400g",
+    "price_clp": 1250,
+    "net_amount": 0.4,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [
+      "en:pefc"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/257/501/5662/front_es.5.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802575015600",
+    "name": "Fideo Pasta Integral Spaghetti N°5",
+    "brand": "Carozzi",
+    "category": "fideos-400g",
+    "price_clp": 780,
+    "net_amount": 0.4,
+    "net_unit": "kg",
+    "ecoscore_score": 69.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:source-of-fibre"
+    ],
+    "origins": [
+      "en:unknown"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/257/501/5600/front_es.23.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802575006035",
+    "name": "Fideo Pasta Corbatas N°80",
+    "brand": "Carozzi",
+    "category": "fideos-400g",
+    "price_clp": 1400,
+    "net_amount": 0.4,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "b",
+    "labels": [
+      "en:source-of-proteins"
+    ],
+    "origins": [
+      "en:unknown"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/257/500/6035/front_es.15.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802575034014",
+    "name": "Fideo Pasta Mix Tallarines N°87 Espinaca Bolsa",
+    "brand": "Carozzi",
+    "category": "fideos-400g",
+    "price_clp": 950,
+    "net_amount": 0.4,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [
+      "en:contains-gluten"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/257/503/4014/front_en.11.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802575034038",
+    "name": "Fideo Pasta Mix Spaghetti N°5 Tricolor Bolsa",
+    "brand": "Carozzi",
+    "category": "fideos-400g",
+    "price_clp": 810,
+    "net_amount": 0.4,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/257/503/4038/front_en.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804608221811",
+    "name": "Spaguetti sémola selección",
+    "brand": "Selección",
+    "category": "fideos-400g",
+    "price_clp": 1430,
+    "net_amount": 0.4,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [
+      "en:made-in-italy"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/460/822/1811/front_fr.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802500003023",
+    "name": "Fideo Pasta Corbatas N°88 Bolsa",
+    "brand": "Lucchetti",
+    "category": "fideos-400g",
+    "price_clp": 870,
+    "net_amount": 0.4,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "a",
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/250/000/3023/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802575004833",
+    "name": "Fideo Pasta Fettucinne N°88",
+    "brand": "Carozzi",
+    "category": "fideos-400g",
+    "price_clp": 1230,
+    "net_amount": 0.4,
+    "net_unit": "kg",
+    "ecoscore_score": 69.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:source-of-proteins"
+    ],
+    "origins": [
+      "en:unknown"
+    ],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/257/500/4833/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802810002310",
+    "name": "Aceite Oliva Extra Virgen Botella",
+    "brand": "Chef",
+    "category": "aceite-1l",
+    "price_clp": 3820,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 27.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/281/000/2310/front_es.9.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7790272001005",
+    "name": "Aceite de girasol",
+    "brand": "Natura",
+    "category": "aceite-1l",
+    "price_clp": 4150,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 57.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": "c",
+    "labels": [
+      "en:no-gluten",
+      "en:with-sunflower-oil",
+      "es:sin-tacc"
+    ],
+    "origins": [
+      "en:argentina"
+    ],
+    "packaging": [
+      "en:plastic",
+      "en:pet-polyethylene-terephthalate"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/779/027/200/1005/front_es.44.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804647960528",
+    "name": "Aceite de Coco",
+    "brand": "B organics",
+    "category": "aceite-1l",
+    "price_clp": 3730,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "e",
+    "labels": [
+      "en:organic",
+      "en:kosher",
+      "en:usda-organic"
+    ],
+    "origins": [
+      "en:sri-lanka"
+    ],
+    "packaging": [
+      "en:glass"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/464/796/0528/front_es.21.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804616320056",
+    "name": "Azeite de Oliva",
+    "brand": "Los doscientas",
+    "category": "aceite-1l",
+    "price_clp": 3170,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 27.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/461/632/0056/front_en.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7808760900461",
+    "name": "aceite de oliva extra virgen",
+    "brand": "Huasco",
+    "category": "aceite-1l",
+    "price_clp": 3370,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 42.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [
+      "en:glass"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/876/090/0461/front_es.13.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7808760900478",
+    "name": "Aceite de oliva Extra Virgen",
+    "brand": null,
+    "category": "aceite-1l",
+    "price_clp": 3980,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 27.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/876/090/0478/front_fr.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7803500020492",
+    "name": "Aceite de coco",
+    "brand": "mi tierra",
+    "category": "aceite-1l",
+    "price_clp": 4430,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "e",
+    "labels": [
+      "en:no-gluten"
+    ],
+    "origins": [],
+    "packaging": [
+      "es:producto"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/350/002/0492/front_fr.10.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7790272007694",
+    "name": "Aceite 100% Maravilla",
+    "brand": "Lider",
+    "category": "aceite-1l",
+    "price_clp": 2940,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 53.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": "c",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/779/027/200/7694/front_es.26.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804610401171",
+    "name": "aceite de coco",
+    "brand": "ghosh",
+    "category": "aceite-1l",
+    "price_clp": 2380,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "e",
+    "labels": [],
+    "origins": [
+      "en:india"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/461/040/1171/front_es.6.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804616320179",
+    "name": "Aceite de oliva extra virgen",
+    "brand": "Olivo de Plata",
+    "category": "aceite-1l",
+    "price_clp": 3330,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 27.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/461/632/0179/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7801505231912",
+    "name": "Azúcar blanca granulada",
+    "brand": "Iansa",
+    "category": "azucar-1kg",
+    "price_clp": 1350,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 81.0,
+    "ecoscore_grade": "a",
+    "nutriscore_grade": "e",
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/150/523/1912/front_es.6.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7801505231974",
+    "name": "Azúcar Flor Bolsa",
+    "brand": "Iansa",
+    "category": "azucar-1kg",
+    "price_clp": 1560,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 81.0,
+    "ecoscore_grade": "a",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/150/523/1974/front_es.16.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804655342507",
+    "name": "azucar rubia Winkler SPECIA",
+    "brand": "Winkler",
+    "category": "azucar-1kg",
+    "price_clp": 1640,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 76.0,
+    "ecoscore_grade": "a",
+    "nutriscore_grade": "e",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/465/534/2507/front_en.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7803500010233",
+    "name": "Azucar rubio premium",
+    "brand": "Nutrisa",
+    "category": "azucar-1kg",
+    "price_clp": 1290,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 45.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": null,
+    "labels": [
+      "en:no-gluten"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/350/001/0233/front_en.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7807910004554",
+    "name": "Azúcar granulada",
+    "brand": null,
+    "category": "azucar-1kg",
+    "price_clp": 1210,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 76.0,
+    "ecoscore_grade": "a",
+    "nutriscore_grade": "e",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/791/000/4554/front_fr.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7801505000327",
+    "name": "Azúcar Blanca Granulada Light con Sucralosa Bolsa",
+    "brand": "Iansa",
+    "category": "azucar-1kg",
+    "price_clp": 1570,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 76.0,
+    "ecoscore_grade": "a",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/150/500/0327/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7801610350652",
+    "name": "Coca-Cola Zero Azucar",
+    "brand": "Coca-Cola",
+    "category": "azucar-1kg",
+    "price_clp": 1340,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "c",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/161/035/0652/front_es.22.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "0769602445427",
+    "name": "Panela",
+    "brand": "Emporio comercial cusco",
+    "category": "azucar-1kg",
+    "price_clp": 1130,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 53.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [
+      "en:colombia"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/076/960/244/5427/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804608220128",
+    "name": "Lentejas",
+    "brand": "Coliseo",
+    "category": "lentejas-1kg",
+    "price_clp": 3440,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": 74.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "en:bag"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/460/822/0128/front_es.5.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "manual-lentejas-1kg-01",
+    "name": "Lentejas 1 kg",
+    "brand": "Wasil",
+    "category": "lentejas-1kg",
+    "price_clp": 2930,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "a",
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": null,
+    "source": "manual"
+  },
+  {
+    "barcode": "manual-lentejas-1kg-02",
+    "name": "Lentejas grado 1 1 kg",
+    "brand": "Tucapel",
+    "category": "lentejas-1kg",
+    "price_clp": 2890,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "a",
+    "labels": [],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": null,
+    "source": "manual"
+  },
+  {
+    "barcode": "manual-lentejas-1kg-03",
+    "name": "Lentejón 1 kg",
+    "brand": "Selecta",
+    "category": "lentejas-1kg",
+    "price_clp": 2600,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "a",
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": null,
+    "source": "manual"
+  },
+  {
+    "barcode": "manual-lentejas-1kg-04",
+    "name": "Lentejas orgánicas 1 kg",
+    "brand": "Banquete",
+    "category": "lentejas-1kg",
+    "price_clp": 3250,
+    "net_amount": 1.0,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:organic"
+    ],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": null,
+    "source": "manual"
+  },
+  {
+    "barcode": "7702367003917",
+    "name": "Lomitos Atún en Agua",
+    "brand": "Van Camp's",
+    "category": "atun-lata",
+    "price_clp": 2120,
+    "net_amount": 0.16,
+    "net_unit": "kg",
+    "ecoscore_score": 31.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:kosher",
+      "en:no-preservatives",
+      "en:dolphin-safe",
+      "en:no-additives",
+      "en:orthodox-union-kosher",
+      "en:Made in Colombia"
+    ],
+    "origins": [
+      "en:unknown"
+    ],
+    "packaging": [
+      "en:metal",
+      "en:can",
+      "en:canned",
+      "en:food-can",
+      "en:steel",
+      "en:tin-plated-steel"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/770/236/700/3917/front_es.106.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804608223082",
+    "name": "LOMITOS DE ATÚN EN AGUA",
+    "brand": "DoraSol",
+    "category": "atun-lata",
+    "price_clp": 2470,
+    "net_amount": 0.16,
+    "net_unit": "kg",
+    "ecoscore_score": 18.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/460/822/3082/front_es.17.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7801268002033",
+    "name": "Atun en aceite (Angelmo)",
+    "brand": "Angelmo",
+    "category": "atun-lata",
+    "price_clp": 2370,
+    "net_amount": 0.16,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:omega-3",
+      "en:high-in-omega-3"
+    ],
+    "origins": [
+      "en:china"
+    ],
+    "packaging": [
+      "en:can"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/126/800/2033/front_es.16.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7807910040026",
+    "name": "Atún",
+    "brand": "Cuisine & Co",
+    "category": "atun-lata",
+    "price_clp": 2280,
+    "net_amount": 0.16,
+    "net_unit": "kg",
+    "ecoscore_score": 18.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/791/004/0026/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7702367000022",
+    "name": "Lomitos de Atún en Agua",
+    "brand": "Van Camp's",
+    "category": "atun-lata",
+    "price_clp": 2140,
+    "net_amount": 0.16,
+    "net_unit": "kg",
+    "ecoscore_score": 33.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "e",
+    "labels": [
+      "en:no-gluten",
+      "en:kosher",
+      "en:dolphin-safe"
+    ],
+    "origins": [
+      "en:colombia"
+    ],
+    "packaging": [
+      "en:metal",
+      "en:can",
+      "en:canned",
+      "en:food-can",
+      "en:steel",
+      "en:tin-plated-steel"
+    ],
+    "image_url": null,
+    "source": "off"
+  },
+  {
+    "barcode": "7861212401572",
+    "name": "Lomos de atún en aceite de girasol",
+    "brand": "puerto cayo",
+    "category": "atun-lata",
+    "price_clp": 1470,
+    "net_amount": 0.16,
+    "net_unit": "kg",
+    "ecoscore_score": 23.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "en:metal"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/786/121/240/1572/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804647172938",
+    "name": "Atún en trozos",
+    "brand": "Precio Uno",
+    "category": "atun-lata",
+    "price_clp": 2120,
+    "net_amount": 0.16,
+    "net_unit": "kg",
+    "ecoscore_score": 23.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:dolphin-safe"
+    ],
+    "origins": [
+      "en:vietnam"
+    ],
+    "packaging": [
+      "es:2"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/464/717/2938/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7807910034438",
+    "name": "Atun lomitos",
+    "brand": "Cuisine & Co",
+    "category": "atun-lata",
+    "price_clp": 1300,
+    "net_amount": 0.16,
+    "net_unit": "kg",
+    "ecoscore_score": 18.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "a",
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "en:can",
+      "en:food-can"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/791/003/4438/front_fr.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804651400164",
+    "name": "Atún Lomitos en Agua",
+    "brand": "La Romana",
+    "category": "atun-lata",
+    "price_clp": 1320,
+    "net_amount": 0.16,
+    "net_unit": "kg",
+    "ecoscore_score": 19.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "c",
+    "labels": [],
+    "origins": [
+      "en:ecuador"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/465/140/0164/front_en.14.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7702367463421",
+    "name": "Lomitos de Atún en Agua",
+    "brand": "Van Camp's",
+    "category": "atun-lata",
+    "price_clp": 1690,
+    "net_amount": 0.16,
+    "net_unit": "kg",
+    "ecoscore_score": 31.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": null,
+    "labels": [
+      "en:kosher",
+      "en:dolphin-safe",
+      "en:orthodox-union-kosher",
+      "en:Made in Colombia"
+    ],
+    "origins": [
+      "en:unknown"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/770/236/746/3421/front_es.6.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802950002126",
+    "name": "Tradición",
+    "brand": "Nescafé",
+    "category": "cafe-170g",
+    "price_clp": 6890,
+    "net_amount": 0.17,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "en:canned"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/295/000/2126/front_es.21.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802800500413",
+    "name": "Café Clásico Tarro",
+    "brand": "Monterrey",
+    "category": "cafe-170g",
+    "price_clp": 5400,
+    "net_amount": 0.17,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [
+      "en:unknown"
+    ],
+    "packaging": [
+      "en:multilayer-composite",
+      "en:canister",
+      "en:paper-and-fibreboard-aluminium"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/280/050/0413/front_es.8.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802950002171",
+    "name": "Café Instantáneo Dolca Tarro",
+    "brand": "Nescafé",
+    "category": "cafe-170g",
+    "price_clp": 4570,
+    "net_amount": 0.17,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "en:tarro"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/295/000/2171/front_ca.22.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7613033907289",
+    "name": "Nescafé • Café Instantáneo Tradicional Tarro 150G",
+    "brand": "Nestlé",
+    "category": "cafe-170g",
+    "price_clp": 5150,
+    "net_amount": 0.17,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [
+      "en:switzerland"
+    ],
+    "packaging": [
+      "en:can"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/390/7289/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802950002133",
+    "name": "Nescafe tradicion",
+    "brand": "Nescafé",
+    "category": "cafe-170g",
+    "price_clp": 5260,
+    "net_amount": 0.17,
+    "net_unit": "kg",
+    "ecoscore_score": -20.0,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/295/000/2133/front_en.7.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7613032836740",
+    "name": "Nescafé decaf",
+    "brand": "Nestlé",
+    "category": "cafe-170g",
+    "price_clp": 5200,
+    "net_amount": 0.17,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [
+      "en:no-caffeine"
+    ],
+    "origins": [],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/283/6740/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7613032203795",
+    "name": "NESCAFE TRADICIÓN.",
+    "brand": "Nescafé",
+    "category": "cafe-170g",
+    "price_clp": 5630,
+    "net_amount": 0.17,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/220/3795/front_es.13.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7613032836641",
+    "name": "Nescafé Decaf Descafeinado",
+    "brand": "Nescafé",
+    "category": "cafe-170g",
+    "price_clp": 4470,
+    "net_amount": 0.17,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [
+      "en:no-caffeine"
+    ],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/283/6641/front_es.9.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7613032203122",
+    "name": "cafe",
+    "brand": null,
+    "category": "cafe-170g",
+    "price_clp": 5890,
+    "net_amount": 0.17,
+    "net_unit": "kg",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/220/3122/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7613032835811",
+    "name": "Nescafé Decaf",
+    "brand": "Nescafé",
+    "category": "cafe-170g",
+    "price_clp": 6940,
+    "net_amount": 0.17,
+    "net_unit": "kg",
+    "ecoscore_score": -20.0,
+    "ecoscore_grade": null,
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/283/5811/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802920000930",
+    "name": "Mi YOGHURT BATIDO SABOR FRUTILLA",
+    "brand": "COLUN",
+    "category": "yogurt-1l",
+    "price_clp": 2980,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 71.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "c",
+    "labels": [
+      "en:no-colorings"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/292/000/0930/front_es.21.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802900001407",
+    "name": "Yoghurt Protein Sabor Frutilla Pote",
+    "brand": "Soprole",
+    "category": "yogurt-1l",
+    "price_clp": 2860,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 71.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "a",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/1407/front_es.39.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802930005352",
+    "name": "Yogurt Griego Protein Natural",
+    "brand": "QUILLAYES",
+    "category": "yogurt-1l",
+    "price_clp": 2390,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 73.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:no-gluten",
+      "en:no-lactose"
+    ],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/293/000/5352/front_es.28.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7613036467339",
+    "name": "yogurt griego",
+    "brand": "Nestlé",
+    "category": "yogurt-1l",
+    "price_clp": 2940,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 76.0,
+    "ecoscore_grade": "a",
+    "nutriscore_grade": "c",
+    "labels": [
+      "es:Yogurt griego"
+    ],
+    "origins": [],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/646/7339/front_es.16.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802900004521",
+    "name": "Yoghurt Natural",
+    "brand": "Soprole",
+    "category": "yogurt-1l",
+    "price_clp": 1630,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 71.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/290/000/4521/front_en.9.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802900230227",
+    "name": "Yoghurt Batido Sabor Frutilla Pote",
+    "brand": "Soprole",
+    "category": "yogurt-1l",
+    "price_clp": 2020,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 22.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "e",
+    "labels": [],
+    "origins": [],
+    "packaging": [
+      "en:plastic",
+      "es:producto"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/290/023/0227/front_es.14.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802900130114",
+    "name": "Yoghurt Natural Soprole",
+    "brand": "Soprole",
+    "category": "yogurt-1l",
+    "price_clp": 2150,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 76.0,
+    "ecoscore_grade": "a",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/290/013/0114/front_es.25.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802920009070",
+    "name": "yogurt natural  colun",
+    "brand": "colun",
+    "category": "yogurt-1l",
+    "price_clp": 2500,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 78.0,
+    "ecoscore_grade": "a",
+    "nutriscore_grade": "a",
+    "labels": [],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/292/000/9070/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7613036464963",
+    "name": "Nestlé Sabor Frutilla",
+    "brand": "Nestlé",
+    "category": "yogurt-1l",
+    "price_clp": 2840,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 68.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:no-gluten"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/646/4963/front_en.9.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802910007062",
+    "name": "Yoghurt Protein Sabor natural endulzado Pote",
+    "brand": "Loncoleche",
+    "category": "yogurt-1l",
+    "price_clp": 2880,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 71.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "a",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/291/000/7062/front_en.54.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7800120170163",
+    "name": "Vivo Avena instantánea",
+    "brand": "Vivo",
+    "category": "cereal-500g",
+    "price_clp": 4980,
+    "net_amount": 0.5,
+    "net_unit": "kg",
+    "ecoscore_score": 41.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:contains-gluten",
+      "en:pefc"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/012/017/0163/front_en.5.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804000001431",
+    "name": "Hojuelas sabor chocolate",
+    "brand": "Enlinea",
+    "category": "cereal-500g",
+    "price_clp": 2870,
+    "net_amount": 0.5,
+    "net_unit": "kg",
+    "ecoscore_score": 46.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:low-or-no-sodium",
+      "en:low-sodium",
+      "en:no-added-sugar"
+    ],
+    "origins": [],
+    "packaging": [
+      "en:box"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/400/000/1431/front_es.27.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7800120169235",
+    "name": "Cereal Line Berries",
+    "brand": "Vivo",
+    "category": "cereal-500g",
+    "price_clp": 3710,
+    "net_amount": 0.5,
+    "net_unit": "kg",
+    "ecoscore_score": 55.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": "c",
+    "labels": [
+      "en:pefc"
+    ],
+    "origins": [],
+    "packaging": [
+      "fr:carton-box"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/012/016/9235/front_es.9.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802215303388",
+    "name": "Barra cereal frutos rojos y yogurt",
+    "brand": "Costa",
+    "category": "cereal-500g",
+    "price_clp": 2600,
+    "net_amount": 0.5,
+    "net_unit": "kg",
+    "ecoscore_score": 31.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "d",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/221/530/3388/front_es.6.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7800120162212",
+    "name": "Check 3 Cereales",
+    "brand": "Vivo",
+    "category": "cereal-500g",
+    "price_clp": 3730,
+    "net_amount": 0.5,
+    "net_unit": "kg",
+    "ecoscore_score": 45.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:incorrect-data-on-label",
+      "en:incorrect-nutrition-facts-on-label",
+      "en:no-added-sugar",
+      "en:pefc"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/012/016/2212/front_en.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7800120169204",
+    "name": "Cereal Line Integral",
+    "brand": "Vivo",
+    "category": "cereal-500g",
+    "price_clp": 2960,
+    "net_amount": 0.5,
+    "net_unit": "kg",
+    "ecoscore_score": 41.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "c",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/012/016/9204/front_es.14.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7800120170170",
+    "name": "Vivo Avena instantánea",
+    "brand": "Carozzi",
+    "category": "cereal-500g",
+    "price_clp": 2770,
+    "net_amount": 0.5,
+    "net_unit": "kg",
+    "ecoscore_score": 62.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:source-of-fibre"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/012/017/0170/front_en.15.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7800120169242",
+    "name": "Cereal Vivo 350g",
+    "brand": "Vivo",
+    "category": "cereal-500g",
+    "price_clp": 2550,
+    "net_amount": 0.5,
+    "net_unit": "kg",
+    "ecoscore_score": 41.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "c",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/012/016/9242/front_fr.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7807910037149",
+    "name": "Avena integral 100% natural instantánea",
+    "brand": "Cuisine & Co",
+    "category": "cereal-500g",
+    "price_clp": 4510,
+    "net_amount": 0.5,
+    "net_unit": "kg",
+    "ecoscore_score": 77.0,
+    "ecoscore_grade": "a",
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:no-additives",
+      "en:bajo-aporte-en-grasas-saturadas",
+      "en:buena-fuente-de-fibra"
+    ],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [
+      "en:plastic",
+      "en:pp-polypropylene"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/791/003/7149/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7613287521507",
+    "name": "Chocapic Sin Azúcar Añadida",
+    "brand": "Nestlé",
+    "category": "cereal-500g",
+    "price_clp": 3800,
+    "net_amount": 0.5,
+    "net_unit": "kg",
+    "ecoscore_score": 37.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "a",
+    "labels": [
+      "en:no-added-sugar",
+      "en:CPU"
+    ],
+    "origins": [
+      "en:unknown"
+    ],
+    "packaging": [
+      "en:plastic",
+      "en:paper",
+      "en:bag",
+      "en:box"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/761/328/752/1507/front_es.21.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802230086648",
+    "name": "Galletas Soda Clásica Bolsa.",
+    "brand": "McKay",
+    "category": "galletas",
+    "price_clp": 1140,
+    "net_amount": 0.3,
+    "net_unit": "kg",
+    "ecoscore_score": 54.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": "c",
+    "labels": [
+      "en:high-in-calories"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/223/008/6648/front_en.37.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7803520140026",
+    "name": "Galleta Emparedado de Frutilla Bolsa",
+    "brand": "Ecovida",
+    "category": "galletas",
+    "price_clp": 850,
+    "net_amount": 0.3,
+    "net_unit": "kg",
+    "ecoscore_score": 37.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "c",
+    "labels": [
+      "en:vegetarian",
+      "en:no-lactose",
+      "en:vegan"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/352/014/0026/front_es.24.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7750727006665",
+    "name": "Galletas de Maíz horneadas",
+    "brand": "Sanissimo",
+    "category": "galletas",
+    "price_clp": 1610,
+    "net_amount": 0.3,
+    "net_unit": "kg",
+    "ecoscore_score": 47.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": "c",
+    "labels": [
+      "en:no-colorings"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/775/072/700/6665/front_es.19.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802215505287",
+    "name": "Chocolate",
+    "brand": "Costa",
+    "category": "galletas",
+    "price_clp": 980,
+    "net_amount": 0.3,
+    "net_unit": "kg",
+    "ecoscore_score": 46.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": "e",
+    "labels": [
+      "en:high-in-calories",
+      "en:high-in-saturated-fats",
+      "en:high-in-sugars"
+    ],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [
+      "en:plastic",
+      "en:pp-5-polypropylene",
+      "en:bag"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/221/550/5287/front_es.22.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802215504594",
+    "name": "nik sabor chirimoya alegre",
+    "brand": "Costa",
+    "category": "galletas",
+    "price_clp": 1260,
+    "net_amount": 0.3,
+    "net_unit": "kg",
+    "ecoscore_score": 64.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "e",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/221/550/4594/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802225688475",
+    "name": "Galletas de arroz",
+    "brand": "Selz",
+    "category": "galletas",
+    "price_clp": 940,
+    "net_amount": 0.3,
+    "net_unit": "kg",
+    "ecoscore_score": 70.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/222/568/8475/front_es.26.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802225689847",
+    "name": "Salvado Linaza",
+    "brand": "Salz",
+    "category": "galletas",
+    "price_clp": 750,
+    "net_amount": 0.3,
+    "net_unit": "kg",
+    "ecoscore_score": 47.0,
+    "ecoscore_grade": "c",
+    "nutriscore_grade": "a",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/222/568/9847/front_es.10.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802215511011",
+    "name": "Galletas Saladas Bolsa",
+    "brand": "Crackelet",
+    "category": "galletas",
+    "price_clp": 1790,
+    "net_amount": 0.3,
+    "net_unit": "kg",
+    "ecoscore_score": 37.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "d",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/221/551/1011/front_es.21.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802215501623",
+    "name": "Pack Galletas Salvado y germen de trigo",
+    "brand": "Vivo",
+    "category": "galletas",
+    "price_clp": 630,
+    "net_amount": 0.3,
+    "net_unit": "kg",
+    "ecoscore_score": 44.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "c",
+    "labels": [
+      "en:no-cholesterol",
+      "es:ALTO EN CALORIAS - Ministerio de salud (Chile)"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/221/550/1623/front_en.5.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802215502514",
+    "name": "DINDON",
+    "brand": "Costa",
+    "category": "galletas",
+    "price_clp": 1640,
+    "net_amount": 0.3,
+    "net_unit": "kg",
+    "ecoscore_score": 32.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "e",
+    "labels": [
+      "en:high-in-calories",
+      "en:high-in-saturated-fats",
+      "en:high-in-sugars",
+      "en:Made in Chile"
+    ],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [
+      "en:plastic",
+      "en:pp-5-polypropylene",
+      "en:bag"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/221/550/2514/front_es.32.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802920203300",
+    "name": "Mantequilla Con sal",
+    "brand": "Colun",
+    "category": "mantequilla-250g",
+    "price_clp": 2500,
+    "net_amount": 0.25,
+    "net_unit": "kg",
+    "ecoscore_score": 19.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "e",
+    "labels": [
+      "en:no-lactose"
+    ],
+    "origins": [],
+    "packaging": [
+      "es:producto"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/292/020/3300/front_es.18.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802900121013",
+    "name": "Mantequilla con Sal",
+    "brand": "Soprole",
+    "category": "mantequilla-250g",
+    "price_clp": 3850,
+    "net_amount": 0.25,
+    "net_unit": "kg",
+    "ecoscore_score": 19.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "e",
+    "labels": [
+      "en:no-gluten",
+      "en:no-lactose"
+    ],
+    "origins": [],
+    "packaging": [
+      "es:producto"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/290/012/1013/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802920001326",
+    "name": "Mantequilla Untable Tradicional",
+    "brand": "Colun",
+    "category": "mantequilla-250g",
+    "price_clp": 3720,
+    "net_amount": 0.25,
+    "net_unit": "kg",
+    "ecoscore_score": 31.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "e",
+    "labels": [],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/292/000/1326/front_es.8.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802920202105",
+    "name": "Mantequilla Con sal",
+    "brand": "Colun",
+    "category": "mantequilla-250g",
+    "price_clp": 3160,
+    "net_amount": 0.25,
+    "net_unit": "kg",
+    "ecoscore_score": 35.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "e",
+    "labels": [
+      "es:sistema-de-etiquetado-frontal-de-alimentos-y-bebidas",
+      "es:exceso-grasas-saturadas",
+      "es:Mantequilla"
+    ],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [
+      "en:paper"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/292/020/2105/front_es.23.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7808709504347",
+    "name": "Mantequilla",
+    "brand": "Surlat",
+    "category": "mantequilla-250g",
+    "price_clp": 3470,
+    "net_amount": 0.25,
+    "net_unit": "kg",
+    "ecoscore_score": 21.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "e",
+    "labels": [
+      "en:no-gluten"
+    ],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/870/950/4347/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802910006324",
+    "name": "Mezcla de mantequilla y aceite de canola",
+    "brand": null,
+    "category": "mantequilla-250g",
+    "price_clp": 3660,
+    "net_amount": 0.25,
+    "net_unit": "kg",
+    "ecoscore_score": 19.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "e",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/291/000/6324/front_fr.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "0606110333375",
+    "name": "Ghee",
+    "brand": null,
+    "category": "mantequilla-250g",
+    "price_clp": 3890,
+    "net_amount": 0.25,
+    "net_unit": "kg",
+    "ecoscore_score": 19.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "e",
+    "labels": [
+      "en:no-lactose"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/060/611/033/3375/front_fr.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802910009172",
+    "name": "MANTEQUILLA RECETA ARTESANAL",
+    "brand": "Las Parcelas de Valdivia",
+    "category": "mantequilla-250g",
+    "price_clp": 2900,
+    "net_amount": 0.25,
+    "net_unit": "kg",
+    "ecoscore_score": 19.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "e",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/291/000/9172/front_es.9.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7808709502626",
+    "name": "Mantequilla Con Sal Tradicional",
+    "brand": "Lider",
+    "category": "mantequilla-250g",
+    "price_clp": 2700,
+    "net_amount": 0.25,
+    "net_unit": "kg",
+    "ecoscore_score": 19.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/870/950/2626/front_fr.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7808709503272",
+    "name": "Mantequilla Surlat, sin lactosa",
+    "brand": "Surlat",
+    "category": "mantequilla-250g",
+    "price_clp": 3140,
+    "net_amount": 0.25,
+    "net_unit": "kg",
+    "ecoscore_score": 19.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "b",
+    "labels": [
+      "en:no-lactose"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/870/950/3272/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7807910036296",
+    "name": "Huevos",
+    "brand": null,
+    "category": "huevos-12",
+    "price_clp": 4790,
+    "net_amount": 12.0,
+    "net_unit": "unit",
+    "ecoscore_score": 62.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "e",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/791/003/6296/front_fr.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804165000089",
+    "name": "Huevo Grande Blanco",
+    "brand": "El Monte",
+    "category": "huevos-12",
+    "price_clp": 3050,
+    "net_amount": 12.0,
+    "net_unit": "unit",
+    "ecoscore_score": 62.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/416/500/0089/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7809565700010",
+    "name": "Huevos",
+    "brand": "Omega 3",
+    "category": "huevos-12",
+    "price_clp": 3710,
+    "net_amount": 12.0,
+    "net_unit": "unit",
+    "ecoscore_score": 62.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": null,
+    "source": "off"
+  },
+  {
+    "barcode": "7804133000035",
+    "name": "Huevo Extra Blanco",
+    "brand": "Cinta Azul",
+    "category": "huevos-12",
+    "price_clp": 4300,
+    "net_amount": 12.0,
+    "net_unit": "unit",
+    "ecoscore_score": 31.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": null,
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": null,
+    "source": "off"
+  },
+  {
+    "barcode": "9789568077808",
+    "name": "Huevos",
+    "brand": "Gallina Feliz",
+    "category": "huevos-12",
+    "price_clp": 3280,
+    "net_amount": 12.0,
+    "net_unit": "unit",
+    "ecoscore_score": 62.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": null,
+    "source": "off"
+  },
+  {
+    "barcode": "7804644451128",
+    "name": "Ecohuevo - Huevo En Polvo",
+    "brand": "Ecoterra",
+    "category": "huevos-12",
+    "price_clp": 3700,
+    "net_amount": 12.0,
+    "net_unit": "unit",
+    "ecoscore_score": 62.0,
+    "ecoscore_grade": "b",
+    "nutriscore_grade": "e",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": null,
+    "source": "off"
+  },
+  {
+    "barcode": "7801620001841",
+    "name": "watt's",
+    "brand": "Watt's",
+    "category": "jugo-1l",
+    "price_clp": 1610,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 33.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "d",
+    "labels": [],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/162/000/1841/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7803908006173",
+    "name": "guallarauco",
+    "brand": "guallarauco mango",
+    "category": "jugo-1l",
+    "price_clp": 910,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 21.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "d",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/390/800/6173/front_es.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7801620006655",
+    "name": "+mas pera",
+    "brand": "mas",
+    "category": "jugo-1l",
+    "price_clp": 2270,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 23.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "c",
+    "labels": [],
+    "origins": [
+      "en:chile"
+    ],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/162/000/6655/front_fr.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7801620006624",
+    "name": "agua con jugo natural de fruta natural SIN GAS",
+    "brand": "+mas",
+    "category": "jugo-1l",
+    "price_clp": 1390,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": null,
+    "ecoscore_grade": null,
+    "nutriscore_grade": "c",
+    "labels": [
+      "en:no-added-sugar",
+      "es:Sin azúcares bajo en calorías"
+    ],
+    "origins": [
+      "es:producto elaborado por aguas CCU-Nestle Chile S.A."
+    ],
+    "packaging": [
+      "en:plastic"
+    ],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/162/000/6624/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802810006592",
+    "name": "Manzana",
+    "brand": "Watts",
+    "category": "jugo-1l",
+    "price_clp": 1380,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 21.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "c",
+    "labels": [
+      "en:no-colorings"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/281/000/6592/front_es.15.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802820700053",
+    "name": "Néctar Tetra Pack De Naranja Andina",
+    "brand": "Del Valle",
+    "category": "jugo-1l",
+    "price_clp": 1470,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 21.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": "b",
+    "labels": [],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/282/070/0053/front_es.4.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7804658020327",
+    "name": "Jugo de Fruta Orgánico Pura Manzana",
+    "brand": "AMA Time",
+    "category": "jugo-1l",
+    "price_clp": 1840,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 39.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": "d",
+    "labels": [
+      "en:no-added-sugar"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/465/802/0327/front_es.8.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802800576456",
+    "name": "Jugo en Polvo Libre de Azúcar Sabor Piña Sobre",
+    "brand": "Livean",
+    "category": "jugo-1l",
+    "price_clp": 1830,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 21.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": null,
+    "labels": [
+      "en:no-colorings"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/280/057/6456/front_en.3.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802810006325",
+    "name": "DURAZNO",
+    "brand": "Watts",
+    "category": "jugo-1l",
+    "price_clp": 1230,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 21.0,
+    "ecoscore_grade": "e",
+    "nutriscore_grade": null,
+    "labels": [
+      "en:no-colorings"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/281/000/6325/front_es.8.200.jpg",
+    "source": "off"
+  },
+  {
+    "barcode": "7802810053107",
+    "name": "jugo fresco Nara 1L",
+    "brand": "Watt's",
+    "category": "jugo-1l",
+    "price_clp": 2010,
+    "net_amount": 1.0,
+    "net_unit": "l",
+    "ecoscore_score": 39.0,
+    "ecoscore_grade": "d",
+    "nutriscore_grade": null,
+    "labels": [
+      "en:no-added-sugar"
+    ],
+    "origins": [],
+    "packaging": [],
+    "image_url": "https://images.openfoodfacts.org/images/products/780/281/005/3107/front_es.3.200.jpg",
+    "source": "off"
+  }
+]

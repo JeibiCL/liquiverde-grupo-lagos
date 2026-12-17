@@ -1,0 +1,71 @@
+[
+  { "category": "leche-1l", "barcode": "manual-leche-1l-01", "name": "Leche entera 1 L", "brand": "Soprole", "nutriscore_grade": "b", "ecoscore_grade": "c", "origins": ["en:chile"], "packaging": ["en:tetra-pak"] },
+  { "category": "leche-1l", "barcode": "manual-leche-1l-02", "name": "Leche semidescremada 1 L", "brand": "Colun", "nutriscore_grade": "b", "origins": ["en:chile"], "packaging": ["en:tetra-pak"] },
+  { "category": "leche-1l", "barcode": "manual-leche-1l-03", "name": "Leche entera 1 L", "brand": "Loncoleche", "nutriscore_grade": "c", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "leche-1l", "barcode": "manual-leche-1l-04", "name": "Leche orgánica entera 1 L", "brand": "Surlat", "nutriscore_grade": "b", "labels": ["en:organic"], "origins": ["en:chile"], "packaging": ["en:tetra-pak"] },
+
+  { "category": "arroz-1kg", "barcode": "manual-arroz-1kg-01", "name": "Arroz grado 1 largo ancho 1 kg", "brand": "Tucapel", "nutriscore_grade": "a", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "arroz-1kg", "barcode": "manual-arroz-1kg-02", "name": "Arroz grado 2 1 kg", "brand": "Miraflores", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "arroz-1kg", "barcode": "manual-arroz-1kg-03", "name": "Arroz largo fino 1 kg", "brand": "Banquete", "nutriscore_grade": "a", "packaging": ["en:plastic"] },
+  { "category": "arroz-1kg", "barcode": "manual-arroz-1kg-04", "name": "Arroz integral 1 kg", "brand": "Carozzi", "nutriscore_grade": "a", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+
+  { "category": "fideos-400g", "barcode": "manual-fideos-400g-01", "name": "Spaghetti 400 g", "brand": "Carozzi", "nutriscore_grade": "c", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "fideos-400g", "barcode": "manual-fideos-400g-02", "name": "Tallarines N°5 400 g", "brand": "Lucchetti", "nutriscore_grade": "c", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "fideos-400g", "barcode": "manual-fideos-400g-03", "name": "Fideos corbatas 400 g", "brand": "Trattoria", "nutriscore_grade": "c", "packaging": ["en:plastic"] },
+  { "category": "fideos-400g", "barcode": "manual-fideos-400g-04", "name": "Spaghetti integral 400 g", "brand": "Talliani", "nutriscore_grade": "b", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+
+  { "category": "aceite-1l", "barcode": "manual-aceite-1l-01", "name": "Aceite vegetal 1 L", "brand": "Chef", "nutriscore_grade": "d", "packaging": ["en:plastic"] },
+  { "category": "aceite-1l", "barcode": "manual-aceite-1l-02", "name": "Aceite maravilla 1 L", "brand": "Miraflores", "nutriscore_grade": "d", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "aceite-1l", "barcode": "manual-aceite-1l-03", "name": "Aceite de oliva extra virgen 1 L", "brand": "Olave", "nutriscore_grade": "c", "origins": ["en:chile"], "packaging": ["en:glass"] },
+  { "category": "aceite-1l", "barcode": "manual-aceite-1l-04", "name": "Aceite de oliva orgánico 1 L", "brand": "Las Doscientas", "nutriscore_grade": "c", "labels": ["en:organic"], "origins": ["en:chile"], "packaging": ["en:glass"] },
+
+  { "category": "azucar-1kg", "barcode": "manual-azucar-1kg-01", "name": "Azúcar granulada blanca 1 kg", "brand": "Iansa", "nutriscore_grade": "e", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "azucar-1kg", "barcode": "manual-azucar-1kg-02", "name": "Azúcar rubia 1 kg", "brand": "Iansa", "nutriscore_grade": "e", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "azucar-1kg", "barcode": "manual-azucar-1kg-03", "name": "Azúcar light 1 kg", "brand": "Iansa", "nutriscore_grade": "d", "packaging": ["en:plastic"] },
+  { "category": "azucar-1kg", "barcode": "manual-azucar-1kg-04", "name": "Azúcar de caña orgánica 1 kg", "brand": "Dulzura Natural", "nutriscore_grade": "e", "labels": ["en:organic", "en:fair-trade"], "packaging": ["en:paper"] },
+
+  { "category": "lentejas-1kg", "barcode": "manual-lentejas-1kg-01", "name": "Lentejas 1 kg", "brand": "Wasil", "nutriscore_grade": "a", "packaging": ["en:plastic"] },
+  { "category": "lentejas-1kg", "barcode": "manual-lentejas-1kg-02", "name": "Lentejas grado 1 1 kg", "brand": "Tucapel", "nutriscore_grade": "a", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "lentejas-1kg", "barcode": "manual-lentejas-1kg-03", "name": "Lentejón 1 kg", "brand": "Selecta", "nutriscore_grade": "a", "packaging": ["en:plastic"] },
+  { "category": "lentejas-1kg", "barcode": "manual-lentejas-1kg-04", "name": "Lentejas orgánicas 1 kg", "brand": "Banquete", "nutriscore_grade": "a", "labels": ["en:organic"], "origins": ["en:chile"], "packaging": ["en:plastic"] },
+
+  { "category": "atun-lata", "barcode": "manual-atun-lata-01", "name": "Atún lomitos en aceite 160 g", "brand": "San José", "nutriscore_grade": "c", "packaging": ["en:can"] },
+  { "category": "atun-lata", "barcode": "manual-atun-lata-02", "name": "Atún en agua 160 g", "brand": "Robinson Crusoe", "nutriscore_grade": "b", "origins": ["en:chile"], "packaging": ["en:can"] },
+  { "category": "atun-lata", "barcode": "manual-atun-lata-03", "name": "Atún desmenuzado 160 g", "brand": "Colonial", "nutriscore_grade": "c", "packaging": ["en:can"] },
+  { "category": "atun-lata", "barcode": "manual-atun-lata-04", "name": "Atún lomitos pesca sustentable 160 g", "brand": "Van Camp's", "nutriscore_grade": "b", "labels": ["en:sustainable-seafood-msc"], "packaging": ["en:can"] },
+
+  { "category": "cafe-170g", "barcode": "manual-cafe-170g-01", "name": "Café instantáneo 170 g", "brand": "Nescafé", "nutriscore_grade": "c", "packaging": ["en:glass"] },
+  { "category": "cafe-170g", "barcode": "manual-cafe-170g-02", "name": "Café granulado 170 g", "brand": "Monterrey", "packaging": ["en:glass"] },
+  { "category": "cafe-170g", "barcode": "manual-cafe-170g-03", "name": "Café instantáneo gold 170 g", "brand": "Nescafé", "nutriscore_grade": "c", "packaging": ["en:glass"] },
+  { "category": "cafe-170g", "barcode": "manual-cafe-170g-04", "name": "Café orgánico comercio justo 170 g", "brand": "Caligari", "labels": ["en:organic", "en:fair-trade"], "packaging": ["en:glass"] },
+
+  { "category": "yogurt-1l", "barcode": "manual-yogurt-1l-01", "name": "Yogurt natural 1 L", "brand": "Soprole", "nutriscore_grade": "b", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "yogurt-1l", "barcode": "manual-yogurt-1l-02", "name": "Yogurt frutilla 1 L", "brand": "Colun", "nutriscore_grade": "c", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "yogurt-1l", "barcode": "manual-yogurt-1l-03", "name": "Yogurt batido vainilla 1 L", "brand": "Danone", "nutriscore_grade": "c", "packaging": ["en:plastic"] },
+  { "category": "yogurt-1l", "barcode": "manual-yogurt-1l-04", "name": "Yogurt natural de campo 1 L", "brand": "Quillayes", "nutriscore_grade": "b", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+
+  { "category": "cereal-500g", "barcode": "manual-cereal-500g-01", "name": "Hojuelas de maíz 500 g", "brand": "Costa", "nutriscore_grade": "c", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "cereal-500g", "barcode": "manual-cereal-500g-02", "name": "Cereal chocapic 500 g", "brand": "Nestlé", "nutriscore_grade": "d", "packaging": ["en:plastic"] },
+  { "category": "cereal-500g", "barcode": "manual-cereal-500g-03", "name": "Corn flakes 500 g", "brand": "Kellogg's", "nutriscore_grade": "c", "packaging": ["en:plastic"] },
+  { "category": "cereal-500g", "barcode": "manual-cereal-500g-04", "name": "Avena integral 500 g", "brand": "Quaker", "nutriscore_grade": "a", "packaging": ["en:paper"] },
+
+  { "category": "galletas", "barcode": "manual-galletas-01", "name": "Galletas de agua 300 g", "brand": "McKay", "nutriscore_grade": "c", "origins": ["en:chile"], "packaging": ["en:plastic"] },
+  { "category": "galletas", "barcode": "manual-galletas-02", "name": "Galletas vino 300 g", "brand": "Costa", "nutriscore_grade": "d", "packaging": ["en:plastic"] },
+  { "category": "galletas", "barcode": "manual-galletas-03", "name": "Galletas obleas 300 g", "brand": "Nestlé", "nutriscore_grade": "e", "packaging": ["en:plastic"] },
+  { "category": "galletas", "barcode": "manual-galletas-04", "name": "Galletas integrales avena 300 g", "brand": "Tritón", "nutriscore_grade": "c", "packaging": ["en:plastic"] },
+
+  { "category": "mantequilla-250g", "barcode": "manual-mantequilla-250g-01", "name": "Mantequilla con sal 250 g", "brand": "Soprole", "nutriscore_grade": "d", "origins": ["en:chile"], "packaging": ["en:paper"] },
+  { "category": "mantequilla-250g", "barcode": "manual-mantequilla-250g-02", "name": "Mantequilla sin sal 250 g", "brand": "Colun", "nutriscore_grade": "d", "origins": ["en:chile"], "packaging": ["en:paper"] },
+  { "category": "mantequilla-250g", "barcode": "manual-mantequilla-250g-03", "name": "Mantequilla 250 g", "brand": "Calo", "nutriscore_grade": "e", "origins": ["en:chile"], "packaging": ["en:paper"] },
+  { "category": "mantequilla-250g", "barcode": "manual-mantequilla-250g-04", "name": "Mantequilla de campo 250 g", "brand": "Loncoleche", "nutriscore_grade": "d", "origins": ["en:chile"], "packaging": ["en:paper"] },
+
+  { "category": "huevos-12", "barcode": "manual-huevos-12-01", "name": "Huevos blancos x12", "brand": "Yemita", "origins": ["en:chile"], "packaging": ["en:cardboard"] },
+  { "category": "huevos-12", "barcode": "manual-huevos-12-02", "name": "Huevos de color x12", "brand": "Super Huevo", "origins": ["en:chile"], "packaging": ["en:cardboard"] },
+  { "category": "huevos-12", "barcode": "manual-huevos-12-03", "name": "Huevos de campo x12", "brand": "La Granja", "labels": ["en:free-range"], "origins": ["en:chile"], "packaging": ["en:cardboard"] },
+  { "category": "huevos-12", "barcode": "manual-huevos-12-04", "name": "Huevos orgánicos x12", "brand": "Chilhuevos", "labels": ["en:organic", "en:free-range"], "origins": ["en:chile"], "packaging": ["en:cardboard"] },
+
+  { "category": "jugo-1l", "barcode": "manual-jugo-1l-01", "name": "Néctar durazno 1 L", "brand": "Watt's", "nutriscore_grade": "c", "origins": ["en:chile"], "packaging": ["en:tetra-pak"] },
+  { "category": "jugo-1l", "barcode": "manual-jugo-1l-02", "name": "Jugo naranja 1 L", "brand": "Andina", "nutriscore_grade": "d", "packaging": ["en:tetra-pak"] },
+  { "category": "jugo-1l", "barcode": "manual-jugo-1l-03", "name": "Jugo light frutal 1 L", "brand": "Livean", "nutriscore_grade": "b", "packaging": ["en:tetra-pak"] },
+  { "category": "jugo-1l", "barcode": "manual-jugo-1l-04", "name": "Jugo natural manzana 1 L", "brand": "Guallarauco", "nutriscore_grade": "c", "origins": ["en:chile"], "packaging": ["en:tetra-pak"] }
+]
