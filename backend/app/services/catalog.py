@@ -1,0 +1,51 @@
+"""Capa de servicio: lee la DB y aplica el scoring puro sobre los productos.
+
+Toda la I/O (DB) vive acá; `algorithms/scoring.py` se mantiene puro.
+"""
+
+from __future__ import annotations
+
+from sqlmodel import Session, select
+
+from app.algorithms.scoring import ScoreResult, Weights, score_product
+from app.categories import get_category
+from app.models import Product
+
+
+def unit_price_stats(session: Session) -> dict[str, tuple[float, float]]:
+    """Min/max del precio POR UNIDAD (price_clp / net_amount) por categoría.
+
+    Se calcula sobre todo el catálogo (una vez por request) para alimentar el
+    score económico min-max.
+    """
+    rows = session.exec(select(Product.category, Product.price_clp, Product.net_amount)).all()
+    units: dict[str, list[float]] = {}
+    for category, price_clp, net_amount in rows:
+        if price_clp is None or not net_amount:
+            continue
+        units.setdefault(category, []).append(price_clp / net_amount)
+    return {cat: (min(vals), max(vals)) for cat, vals in units.items() if vals}
+
+
+def score_for(
+    product: Product,
+    stats: dict[str, tuple[float, float]],
+    weights: Weights,
+) -> ScoreResult:
+    cat = get_category(product.category)
+    co2 = cat.co2_per_kg if cat else 0.0
+    u_min, u_max = stats.get(product.category, (None, None))
+    return score_product(
+        price_clp=product.price_clp,
+        net_amount=product.net_amount,
+        co2_per_kg=co2,
+        ecoscore_score=product.ecoscore_score,
+        ecoscore_grade=product.ecoscore_grade,
+        nutriscore_grade=product.nutriscore_grade,
+        labels=product.labels,
+        origins=product.origins,
+        packaging=product.packaging,
+        u_min=u_min,
+        u_max=u_max,
+        weights=weights,
+    )
