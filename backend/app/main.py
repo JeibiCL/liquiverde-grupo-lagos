@@ -4,6 +4,7 @@ from pathlib import Path
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 from sqlmodel import Session, select
 
 from app.api import lists, meta, products
@@ -12,6 +13,8 @@ from app.db import create_db_and_tables, engine
 from app.models import Product
 
 SEED_PATH = Path(__file__).resolve().parent.parent / "data" / "products_seed.json"
+# En el deploy (Dockerfile raíz) el build de Vite vive en backend/../static → /app/static.
+STATIC_DIR = Path(__file__).resolve().parent.parent / "static"
 
 
 def seed_if_empty() -> None:
@@ -53,3 +56,9 @@ app.add_middleware(
 app.include_router(meta.router, prefix="/api", tags=["meta"])
 app.include_router(products.router, prefix="/api", tags=["products"])
 app.include_router(lists.router, prefix="/api", tags=["lists"])
+
+# Frontend embebido (Render / Dockerfile raíz). En local sin `static/` no se monta:
+# Vite sigue en :5173 y docker-compose sigue con nginx.
+if STATIC_DIR.is_dir() and (STATIC_DIR / "index.html").is_file():
+    app.mount("/", StaticFiles(directory=STATIC_DIR, html=True), name="frontend")
+

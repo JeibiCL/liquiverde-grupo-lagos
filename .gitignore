@@ -15,6 +15,10 @@ venv/
 node_modules/
 dist/
 
+# Estáticos embebidos (solo se generan en el Dockerfile de deploy)
+backend/static/
+static/
+
 # OS / IDE
 .DS_Store
 .vscode/

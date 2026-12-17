@@ -102,7 +102,7 @@ Abre [http://localhost:5173](http://localhost:5173).
 Vite proxya `/api` → `http://127.0.0.1:8000`, así que no hace falta configurar
 CORS a mano en desarrollo (igual el backend lo tiene habilitado para ese origen).
 
-### 3. Con Docker (todo junto)
+### 3. Con Docker Compose (local, dos contenedores)
 
 Requisito: [Docker Desktop](https://www.docker.com/products/docker-desktop/) (o Docker Engine + Compose).
 
@@ -120,6 +120,9 @@ La app queda en [http://localhost:8080](http://localhost:8080).
 
 Para bajarlo: `Ctrl+C` o `docker compose down`.  
 Para borrar también la base: `docker compose down -v`.
+
+> El `Dockerfile` de la **raíz** es para el deploy en un solo servicio (Render).
+> Compose sigue usando `backend/Dockerfile` y `frontend/Dockerfile`.
 
 ### 4. Tests del backend
 
@@ -438,13 +441,39 @@ timeout.
 - **Barcode sin precio**: un producto solo encontrado en OFF no tiene precio
   local; el score económico queda N/A.
 
+## Deploy (Render)
+
+La app se despliega como **un solo servicio** Web en [Render](https://render.com):
+
+- El `Dockerfile` de la raíz hace el build de Vite, copia el `dist` a `static/`
+  y arranca uvicorn sirviendo **API (`/api`) + frontend**.
+- uvicorn escucha en `0.0.0.0` y el puerto `$PORT` (lo define Render).
+- Al arrancar se crea la DB SQLite y se carga el seed (en el plan gratis el
+  disco **no es persistente**: cada cold start reseedea).
+
+**URL:** <!-- pega aquí el link de Render, ej. https://liquiverde.onrender.com -->
+
+### Nota sobre el plan gratis
+
+En el plan free de Render el servicio **se duerme** tras unos minutos sin uso.
+La primera carga después de eso puede tardar **cerca de un minuto** (cold start).
+Las siguientes, mientras esté despierto, son normales.
+
+### Variables útiles en Render
+
+| Variable | Valor sugerido |
+|---|---|
+| `OFF_USER_AGENT` | `LiquiVerde/0.1 (tu-email@ejemplo.com)` |
+| `CORS_ORIGINS` | la URL pública de Render (por si acaso; el front y la API van en el mismo origen) |
+
+---
+
 ## Mejoras futuras
 
 - Sliders de pesos en el frontend
 - Ítems opcionales en la mochila (“saltar” un grupo)
 - Validar rangos de precio contra Lider/Jumbo/Unimarc
 - Ampliar filtros de limpieza por categoría
-- Deploy
 
 ---
 
