@@ -6,7 +6,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from sqlmodel import Session, select
 
-from app.api import meta, products
+from app.api import lists, meta, products
 from app.config import settings
 from app.db import create_db_and_tables, engine
 from app.models import Product
@@ -52,3 +52,4 @@ app.add_middleware(
 
 app.include_router(meta.router, prefix="/api", tags=["meta"])
 app.include_router(products.router, prefix="/api", tags=["products"])
+app.include_router(lists.router, prefix="/api", tags=["lists"])

@@ -1,4 +1,4 @@
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict, Field
 
 
 class HealthResponse(BaseModel):
@@ -39,8 +39,7 @@ class ProductOut(BaseModel):
     source: str
     price_is_synthetic: bool = True
 
-    class Config:
-        from_attributes = True
+    model_config = ConfigDict(from_attributes=True)
 
 
 class CategoryOut(BaseModel):
@@ -51,3 +50,65 @@ class CategoryOut(BaseModel):
     price_min: int
     price_max: int
     product_count: int
+
+
+# --- POST /lists/optimize ----------------------------------------------------
+
+
+class WeightsIn(BaseModel):
+    eco: float = 0.40
+    env: float = 0.35
+    soc: float = 0.25
+
+
+class ListItemIn(BaseModel):
+    category: str
+    quantity: int = Field(ge=1)
+
+
+class OptimizeRequest(BaseModel):
+    budget: int = Field(gt=0)
+    items: list[ListItemIn]
+    weights: WeightsIn | None = None
+
+
+class BasketItemOut(BaseModel):
+    category: str
+    product: ProductOut
+    quantity: int
+    subtotal: int
+    sustainability: float
+
+
+class BasketOut(BaseModel):
+    items: list[BasketItemOut]
+    total_cost: int
+    sustainability_avg: float
+
+
+class FrontierPointOut(BaseModel):
+    cost: int
+    sustainability_avg: float
+    within_budget: bool
+
+
+class SavingsOut(BaseModel):
+    baseline_cost: int
+    optimized_cost: int
+    amount: int
+    pct: float
+
+
+class ImpactOut(BaseModel):
+    baseline_co2_kg: float
+    optimized_co2_kg: float
+    reduction_kg: float
+    pct: float
+
+
+class OptimizeResponse(BaseModel):
+    recommended: BasketOut
+    cheapest: BasketOut
+    frontier: list[FrontierPointOut]
+    savings: SavingsOut
+    impact: ImpactOut

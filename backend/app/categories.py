@@ -11,6 +11,17 @@ class Category:
     net_amount: float  # 1.0
     net_unit: str  # "kg" | "l" | "unit"
     co2_per_kg: float  # fallback kg CO2e/kg (promedios tipo Agribalyse)
+    # Peso neto en kg para el cálculo de CO2. Si es None se usa net_amount
+    # (válido para kg/l ≈ 1). Para categorías en "unit" (ej. huevos) hay que dar
+    # el peso aproximado del paquete.
+    unit_weight_kg: float | None = None
+
+    @property
+    def net_kg(self) -> float:
+        """Kg netos aproximados para la huella de CO2."""
+        if self.net_unit in ("kg", "l"):
+            return self.net_amount
+        return self.unit_weight_kg if self.unit_weight_kg is not None else self.net_amount
 
 
 # Categorías finas y por presentación: así todas las alternativas de un grupo
@@ -29,7 +40,10 @@ CATEGORIES: list[Category] = [
     Category("cereal-500g", "Cereal ~500 g", ["en:breakfast-cereals"], 2290, 4990, 0.5, "kg", 2.5),
     Category("galletas", "Galletas paquete", ["en:biscuits"], 590, 1790, 0.3, "kg", 2.0),
     Category("mantequilla-250g", "Mantequilla 250 g", ["en:butters"], 2290, 3990, 0.25, "kg", 9.0),
-    Category("huevos-12", "Huevos x12", ["en:chicken-eggs"], 2990, 4990, 12.0, "unit", 4.5),
+    Category(
+        "huevos-12", "Huevos x12", ["en:chicken-eggs"], 2990, 4990, 12.0, "unit", 4.5,
+        unit_weight_kg=0.72,  # 12 huevos × ~60 g
+    ),
     Category("jugo-1l", "Jugo/néctar 1 L", ["en:fruit-juices"], 890, 2290, 1.0, "l", 1.0),
 ]
 

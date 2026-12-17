@@ -5,11 +5,14 @@ Toda la I/O (DB) vive acá; `algorithms/scoring.py` se mantiene puro.
 
 from __future__ import annotations
 
+from dataclasses import asdict
+
 from sqlmodel import Session, select
 
 from app.algorithms.scoring import ScoreResult, Weights, score_product
 from app.categories import get_category
 from app.models import Product
+from app.schemas import ProductOut, ScoreOut
 
 
 def unit_price_stats(session: Session) -> dict[str, tuple[float, float]]:
@@ -49,3 +52,10 @@ def score_for(
         u_max=u_max,
         weights=weights,
     )
+
+
+def to_product_out(product: Product, score: ScoreResult) -> ProductOut:
+    """Serializa un Product + su ScoreResult a ProductOut."""
+    out = ProductOut.model_validate(product)
+    out.score = ScoreOut(**asdict(score))
+    return out

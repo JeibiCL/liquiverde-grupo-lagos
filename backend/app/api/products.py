@@ -1,5 +1,3 @@
-from dataclasses import asdict
-
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy import case
 from sqlmodel import Session, or_, select
@@ -8,8 +6,8 @@ from app.algorithms.scoring import Weights, make_weights
 from app.categories import get_category
 from app.db import get_session
 from app.models import Product
-from app.schemas import ProductOut, ScoreOut
-from app.services.catalog import score_for, unit_price_stats
+from app.schemas import ProductOut
+from app.services.catalog import score_for, to_product_out, unit_price_stats
 
 router = APIRouter()
 
@@ -27,9 +25,7 @@ def get_weights(
 
 
 def _to_out(product: Product, stats, weights: Weights) -> ProductOut:
-    out = ProductOut.model_validate(product)
-    out.score = ScoreOut(**asdict(score_for(product, stats, weights)))
-    return out
+    return to_product_out(product, score_for(product, stats, weights))
 
 
 @router.get("/products", response_model=list[ProductOut])

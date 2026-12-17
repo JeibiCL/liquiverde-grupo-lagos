@@ -159,6 +159,24 @@ def _weighted(parts: list[tuple[float, float]]) -> float:
     return sum(w * x for w, x in parts) / wsum
 
 
+def sustainability(
+    environmental: float | None,
+    social: float | None,
+    weights: Weights = DEFAULT_WEIGHTS,
+) -> float:
+    """Sostenibilidad para la mochila: combina SOLO ambiental y social.
+
+    El precio NO entra (es el otro objetivo de la optimización; meterlo acá sería
+    contarlo dos veces). Re-normaliza sobre las dimensiones presentes.
+    """
+    parts: list[tuple[float, float]] = []
+    if environmental is not None:
+        parts.append((weights.env, environmental))
+    if social is not None:
+        parts.append((weights.soc, social))
+    return _weighted(parts)
+
+
 def score_product(
     *,
     price_clp: int | None,
