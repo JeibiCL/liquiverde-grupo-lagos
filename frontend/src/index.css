@@ -1,0 +1,71 @@
+:root {
+  --lv-bg: #faf7f0;
+  --lv-card: #fffdf8;
+  --lv-border: #ece6d8;
+  --lv-green: #8fbf9f;
+  --lv-green-soft: #dcebdd;
+  --lv-yellow: #f3e3a1;
+  --lv-yellow-soft: #fbf3d5;
+  --lv-terracotta: #e8c4b5;
+  --lv-text: #2f3b33;
+  --lv-text-muted: #7a8077;
+  --lv-shadow: 0 2px 10px rgba(47, 59, 51, 0.05);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Nunito, system-ui, sans-serif;
+  background:
+    radial-gradient(ellipse 80% 50% at 0% -10%, rgba(220, 235, 221, 0.7), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(251, 243, 213, 0.55), transparent 50%),
+    var(--lv-bg);
+  color: var(--lv-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Mantine dimmed / secondary text */
+.mantine-Text-root[data-dimmed],
+[data-mantine-color-scheme] .mantine-Text-root[data-dimmed] {
+  color: var(--lv-text-muted) !important;
+}
+
+.lv-tabs-list {
+  border-bottom: 1px solid var(--lv-border) !important;
+  gap: 0.25rem;
+}
+
+.lv-tab {
+  font-weight: 700 !important;
+  color: var(--lv-text-muted) !important;
+  border-radius: 10px 10px 0 0 !important;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.lv-tab:hover {
+  background: var(--lv-green-soft) !important;
+  color: var(--lv-text) !important;
+}
+
+.lv-tab[data-active="true"],
+.lv-tab[data-active] {
+  color: var(--lv-text) !important;
+  border-bottom-color: var(--lv-green) !important;
+  background: rgba(143, 191, 159, 0.12) !important;
+}
+
+.lv-product-card:hover {
+  border-color: var(--lv-green) !important;
+  box-shadow: 0 4px 14px rgba(143, 191, 159, 0.18);
+}

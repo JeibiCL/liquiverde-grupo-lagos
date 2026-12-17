@@ -174,8 +174,8 @@ export function ListPage() {
           </div>
 
           <SimpleGrid cols={{ base: 1, sm: 2 }} spacing="md">
-            <SavingsCard title="Más barata" basket={result.cheapest} />
-            <SavingsCard title="Recomendada" basket={result.recommended} highlight />
+            <SavingsCard title="Más barata" basket={result.cheapest} accent="yellow" />
+            <SavingsCard title="Recomendada" basket={result.recommended} accent="green" />
           </SimpleGrid>
 
           <Card withBorder padding="md" radius="md">

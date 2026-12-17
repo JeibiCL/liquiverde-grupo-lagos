@@ -7,6 +7,7 @@ import {
   Group,
   Loader,
   Select,
+  SimpleGrid,
   Stack,
   Text,
   TextInput,
@@ -23,6 +24,7 @@ import {
   getSubstitutes,
   searchProducts,
 } from "../api";
+import { ConfidenceLabel } from "../components/ConfidenceLabel";
 import { ExampleDataBadge } from "../components/ExampleDataBadge";
 import { ProductThumb } from "../components/ProductThumb";
 import { ScoreBadge } from "../components/ScoreBadge";
@@ -36,35 +38,42 @@ function ProductCard({
   onClick: () => void;
 }) {
   return (
-    <Card withBorder padding="md" radius="md" onClick={onClick} style={{ cursor: "pointer" }}>
-      <Group justify="space-between" wrap="nowrap" align="flex-start" gap="md">
-        <Group wrap="nowrap" gap="md" style={{ minWidth: 0, flex: 1 }}>
-          <ProductThumb url={product.image_url} alt={product.name} />
-          <div style={{ minWidth: 0 }}>
-            <Group gap="xs" wrap="wrap">
-              <Text fw={600} lineClamp={2}>
-                {product.name}
-              </Text>
-              <ExampleDataBadge product={product} />
-            </Group>
-            <Text size="sm" c="dimmed">
-              {product.brand ?? "Sin marca"}
-            </Text>
-            <Text size="lg" fw={700} mt={4}>
-              {formatCLP(product.price_clp)}
-            </Text>
-          </div>
+    <Card
+      withBorder
+      padding="md"
+      radius="lg"
+      h="100%"
+      onClick={onClick}
+      style={{ cursor: "pointer", transition: "box-shadow 0.15s ease, border-color 0.15s ease" }}
+      className="lv-product-card"
+    >
+      <Stack gap="sm" h="100%">
+        <Group justify="center">
+          <ProductThumb url={product.image_url} alt={product.name} size={120} />
         </Group>
-        {product.score && (
-          <Stack gap={2} align="center" style={{ flexShrink: 0 }}>
-            <ScoreBadge value={product.score.total} />
-            <Text size="xs" c="dimmed" ta="center">
-              {Math.round(product.score.confidence * 100)}% ·{" "}
-              {product.score.confidence >= 1 ? "completo" : "parcial"}
+        <div style={{ flex: 1, minWidth: 0 }}>
+          <Group gap="xs" wrap="wrap" mb={4}>
+            <Text fw={700} lineClamp={2} c="var(--lv-text)">
+              {product.name}
             </Text>
-          </Stack>
-        )}
-      </Group>
+            <ExampleDataBadge product={product} />
+          </Group>
+          <Text size="sm" c="dimmed">
+            {product.brand ?? "Sin marca"}
+          </Text>
+        </div>
+        <Group justify="space-between" align="flex-end" wrap="nowrap">
+          <Text size="lg" fw={800} c="var(--lv-text)">
+            {formatCLP(product.price_clp)}
+          </Text>
+          {product.score && (
+            <Stack gap={2} align="flex-end">
+              <ScoreBadge value={product.score.total} />
+              <ConfidenceLabel confidence={product.score.confidence} />
+            </Stack>
+          )}
+        </Group>
+      </Stack>
     </Card>
   );
 }
@@ -75,7 +84,7 @@ function SubstituteRow({ sub }: { sub: Substitute }) {
     <Card withBorder padding="sm" radius="md">
       <Group justify="space-between" wrap="nowrap" align="flex-start" gap="sm">
         <Group wrap="nowrap" gap="sm" style={{ minWidth: 0, flex: 1 }}>
-          <ProductThumb url={sub.product.image_url} alt={sub.product.name} size={40} />
+          <ProductThumb url={sub.product.image_url} alt={sub.product.name} size={56} />
           <div style={{ minWidth: 0 }}>
             <Group gap="xs" wrap="wrap">
               <Text fw={600} size="sm" lineClamp={2}>
@@ -87,13 +96,21 @@ function SubstituteRow({ sub }: { sub: Substitute }) {
               {sub.product.brand ?? "Sin marca"} · {formatCLP(sub.product.price_clp)}
             </Text>
             <Group gap="xs" mt={4} wrap="wrap">
-              <Badge size="xs" variant="light" color="teal">
-                {sub.label}
-              </Badge>
-              <Text size="xs" c={cheaper ? "teal" : "red"}>
-                {cheaper ? "−" : "+"}
-                {formatCLP(Math.abs(sub.delta_price))}
-              </Text>
+            <Badge
+              size="xs"
+              variant="light"
+              style={{
+                backgroundColor: "var(--lv-green-soft)",
+                color: "var(--lv-text)",
+                fontWeight: 700,
+              }}
+            >
+              {sub.label}
+            </Badge>
+            <Text size="xs" fw={700} style={{ color: cheaper ? "#568A68" : "#A65D4E" }}>
+              {cheaper ? "−" : "+"}
+              {formatCLP(Math.abs(sub.delta_price))}
+            </Text>
               <Text size="xs" c="dimmed">
                 +{sub.delta_total.toFixed(1)} pts
               </Text>
@@ -184,11 +201,11 @@ export function ProductsPage() {
           Sin resultados.
         </Text>
       ) : (
-        <Stack gap="sm">
+        <SimpleGrid cols={{ base: 1, sm: 2, md: 3 }} spacing="md">
           {products.map((p) => (
             <ProductCard key={p.id} product={p} onClick={() => openProduct(p)} />
           ))}
-        </Stack>
+        </SimpleGrid>
       )}
 
       <Drawer
@@ -202,7 +219,7 @@ export function ProductsPage() {
         {selected && (
           <Stack gap="md">
             <Group align="flex-start" wrap="nowrap" gap="md">
-              <ProductThumb url={selected.image_url} alt={selected.name} size={88} />
+              <ProductThumb url={selected.image_url} alt={selected.name} size={112} />
               <div style={{ minWidth: 0 }}>
                 <Group gap="xs" wrap="wrap" mb={4}>
                   <Text fw={700} size="lg" style={{ lineHeight: 1.3 }}>
@@ -225,9 +242,16 @@ export function ProductsPage() {
             </Group>
 
             {selected.score ? (
-              <Card withBorder padding="md" radius="md" bg="gray.0">
+              <Card
+                withBorder
+                padding="md"
+                radius="lg"
+                style={{ background: "var(--lv-green-soft)", borderColor: "var(--lv-border)" }}
+              >
                 <Group justify="space-between" mb="sm">
-                  <Text fw={600}>Desglose del score</Text>
+                  <Text fw={700} c="var(--lv-text)">
+                    Desglose del score
+                  </Text>
                   <ScoreBadge value={selected.score.total} />
                 </Group>
                 <ScoreBreakdown score={selected.score} />

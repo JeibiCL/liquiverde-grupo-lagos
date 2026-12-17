@@ -1,7 +1,8 @@
 import { Badge, Group, Progress, Stack, Text } from "@mantine/core";
 
 import type { Score } from "../api";
-import { scoreColor } from "./ScoreBadge";
+import { ConfidenceLabel } from "./ConfidenceLabel";
+import { scoreColor, scorePalette } from "./ScoreBadge";
 
 function Row({
   label,
@@ -12,18 +13,28 @@ function Row({
   value: number | null;
   note?: string;
 }) {
+  const palette = value === null ? null : scorePalette(value);
   return (
     <div>
       <Group justify="space-between" mb={2}>
         <Group gap="xs">
-          <Text size="sm">{label}</Text>
+          <Text size="sm" c="var(--lv-text)">
+            {label}
+          </Text>
           {note && (
-            <Badge size="xs" color="gray" variant="light">
+            <Badge
+              size="xs"
+              variant="light"
+              style={{
+                backgroundColor: "var(--lv-yellow-soft)",
+                color: "var(--lv-text-muted)",
+              }}
+            >
               {note}
             </Badge>
           )}
         </Group>
-        <Text size="sm" fw={600}>
+        <Text size="sm" fw={700} c="var(--lv-text)">
           {value === null ? "s/d" : Math.round(value)}
         </Text>
       </Group>
@@ -31,6 +42,15 @@ function Row({
         value={value ?? 0}
         color={value === null ? "gray" : scoreColor(value)}
         size="sm"
+        radius="xl"
+        styles={
+          palette
+            ? {
+                section: { backgroundColor: palette.bg },
+                root: { backgroundColor: "var(--lv-border)" },
+              }
+            : { root: { backgroundColor: "var(--lv-border)" } }
+        }
       />
     </div>
   );
@@ -47,11 +67,17 @@ export function ScoreBreakdown({ score }: { score: Score }) {
         note={score.environmental_estimated ? "estimado" : undefined}
       />
       <Row label="Social" value={score.social} />
-      <Group gap="xs">
-        <Text size="xs" c="dimmed">
-          Confianza: {Math.round(score.confidence * 100)}%
-        </Text>
-        <Badge size="xs" variant="light" color={complete ? "teal" : "gray"}>
+      <Group gap="xs" align="center">
+        <ConfidenceLabel confidence={score.confidence} size="sm" />
+        <Badge
+          size="xs"
+          variant="light"
+          style={{
+            backgroundColor: complete ? "var(--lv-green-soft)" : "var(--lv-yellow-soft)",
+            color: "var(--lv-text)",
+            fontWeight: 700,
+          }}
+        >
           {complete ? "dato completo" : "dato parcial"}
         </Badge>
       </Group>
