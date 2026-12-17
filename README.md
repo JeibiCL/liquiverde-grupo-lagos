@@ -41,12 +41,13 @@ Prueba técnica — Grupo Lagos (Software Engineer I).
 
 ### Capturas
 
-<!-- Agrega aquí las capturas en docs/, por ejemplo:
+**Productos**
 
-![Búsqueda de productos](docs/productos.png)
-![Optimización de lista](docs/lista.png)
+![Productos](docs/productos.png)
 
--->
+**Mi lista**
+
+![Mi lista](docs/mi-lista.png)
 
 ---
 
@@ -200,7 +201,7 @@ vuelven a consultar esas categorías. Es heurístico: puede quedar ruido residua
 | `"off"` | Producto real de Open Food Facts (etiquetas / Eco-Score / Nutri-Score de OFF). |
 | `"manual"` | **Producto de ejemplo** armado a mano, fallback si OFF no alcanza el mínimo por categoría. |
 
-### ⚠️ Los precios son sintéticos (todos)
+### Los precios son sintéticos (todos)
 
 Open Food Facts no tiene precios. Se generan de forma **determinística** por
 categoría (rango realista, múltiplos de $10, premium ×1.15 si hay orgánico /
@@ -210,7 +211,7 @@ marca con `price_is_synthetic: true`.
 Los productos encontrados solo por barcode en OFF **no tienen precio**: el score
 económico queda N/A y el total se re-normaliza sobre ambiental y social.
 
-### ⚠️ Los productos `manual` usan marcas reales con datos ilustrativos
+### Los productos `manual` usan marcas reales con datos ilustrativos
 
 Los nombres de marca son solo para verosimilitud. Sus etiquetas, Eco-Score y
 Nutri-Score son **inventados con fines de demostración**:
@@ -313,7 +314,7 @@ Una dimensión `None` **no cuenta como 0**: se re-normalizan los pesos. Así no 
 castiga por un dato que falta.
 
 **Confianza** (0–1) = fracción de dimensiones con dato real (E con precio, A sin
-fallback, S con Nutri-Score). En la UI: “dato completo / parcial”.
+fallback, S con Nutri-Score). En la UI: Confianza X%.
 
 **Limitación:** un producto con Nutri-Score regular puede quedar con total un
 poco más bajo que uno sin dato social (ej. ~51.9 vs ~54.2). Es un trade-off
